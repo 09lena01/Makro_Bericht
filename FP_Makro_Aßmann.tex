@@ -56,7 +56,7 @@
 \newacronym[sort=T]{T}{\ensuremath{T}}{absolute temperature}
 \newacronym[sort=kb]{kB}{\ensuremath{k_B}}{Boltzmann constant}
 \newacronym[sort=pi]{pi}{\ensuremath{\pi}}{pi}
-\newacronym[sort=visc]{eta}{\ensuremath{\eta}}{dynamic viscosity}
+\newacronym[sort=eta]{eta}{\ensuremath{\eta}}{dynamic viscosity}
 \newacronym[sort=n]{n}{\ensuremath{n}}{refractive index}
 \newacronym{SEC}{SEC}{size-exclusion chromatography}
 \newacronym{MALDI}{MALDI-ToF-MS}{matrix assisted laser desorption/ ionization time of flight mass spectrometry}
@@ -95,6 +95,7 @@
 \newacronym{EDC}{EDC-HCl}{\textit{N}-(3-dimethylaminopropyl)-\textit{N'}-ethylcarbodiimide hydrochloride}
 \newacronym{TLC}{TLC}{thin-layer chromatography}
 \newacronym{V70}{V70}{2,2'-Azobis(4-methoxy-2,4-dimethylvaleronitrile)}
+\newacronym{AIBN}{AIBN}{azobisisobutyronitrile}
 
 
 \DeclareSIUnit\year{yr}
@@ -352,7 +353,7 @@
 	\gls{LA} is dissolved in anhydrous \gls{DCM} and chilled using an ice bath. Then \gls{EDC} and \gls{DMAP} are added. Methanol is then slowly added dropwise and the solution is left to warm to room temperature and stirred for \SI{16}{\hour}. To ensure completion of the reaction, the conversion is monitored using \gls{TLC} with a mixture of hexane and ethyl acetate in a volume ratio of 20:1 as the eluent ($\mathrm{R_F}=0.3$). The suspension was diluted with ethyl acetate and washed with 3 x \SI{50}{\milli\liter} \SI{1}{\mole\per\liter} HCl aqueous solution,\linebreak 3 x \SI{50}{\milli\liter} de-ionized water, 3 x \SI{50}{\milli\liter} saturated sodium hydrogen carbonate solution and 3 x \SI{50}{\milli\liter} brine. The organic phase was dried over \SI{4}{\AA} molecular sieves overnight in a round bottom flask covered in aluminum. The molecular sieves were filtered out and the mixture concentrated in vacuo at a bath temperature of \SI{40}{\degreeCelsius}. The purity was checked via \gls{NMR}, and with no signals of \gls{EDC} visible, a few milligrams of \gls{MeHQ} were added to the product and stored in the fridge covered with aluminum foil. For using the \gls{LpMe}, it was diluted in ethyl actetate, filtered over basic aluminum oxide. The solution was then concentrated in vacuo at a bath temperature of \SI{40}{\degreeCelsius}, degassed with argon and stored with aluminum foil in the fridge.\\
 	The \gls{NMR} spectrum of the shaken-out and concentrated monomer can be found in the appendix (\autoref{fig:NMR_LpMe}). It has been successfully established to omit the column chromatography step by using the water soluble \gls{EDC} which is extracted in the separatory funnel. This synthesis procedure provides a reliable and less time and resource consuming way of synthesizing \gls{LpMe} via the Steglich esterification which should be used unless the Fischer esterification can be used for the methyl substituted monomer.
 	\section{Thermal \glsentrytitlecase{RAFT}{long}-Polymerization of \glsentrytitlecase{LpMe}{long}}
-	\subsection{Variation of Conditions for \glsentrytitlecase{MMPDT}{long}}
+	\subsection{Variation of Conditions for \glsentrytitlecase{MMPDT}{long}}\label{subsection:MMPDT}
 	For the \gls{RAFT} polymerization of \gls{LpMe}, only a small variety of \gls{RAFT} agents have been tested, some of which can be found in the work by K. \citeauthor{lee_controlled_2025} or D. \citeauthor{lee_light-mediated_2026} and in both cases initiated via photo-\gls{RAFT}. This work focuses on the homopolymerization of \gls{LpMe} via thermal initiation at low temperatures. For this, a variety of \gls{RAFT} agents were to be tested in different conditions to obtain high conversions and in short times. Especially the work by K. \citeauthor{lee_controlled_2025} is particularly valuable for this work, as it contains the homopolymerization of \gls{LpEt}. Both works show higher conversions and shorter reaction times for trithiocarbonates over benzodithioates. For testing the right reaction conditions, a new trithiocarbonate, \gls{MMPDT} (\autoref{fig:MMPDT}), was chosen. The tested conditions were combinations of reaction temperatures at room temperature and \SI{40}{\degreeCelsius}, as well as bulk and solution polymerizations. The reaction parameters can be found in \autoref{tab:var_condition_RT} and \autoref{tab:var_condition_40}.\cite{lee_controlled_2025,lee_light-mediated_2026}
 	\begin{figure}[H]
 		\begin{subfigure}{0.33\textwidth}
@@ -443,13 +444,51 @@
 	\gls{MALDI} measurements show the most remaining Z-groups for the bulk polymerization at \SI{40}{\degreeCelsius}. In the remaining experiments, the Z-group can be found in one species as well, but \gls{FRP} can also be observed via self-initiation.\\
 	It needs to be mentioned that the \gls{SEC} and \gls{MALDI} measurements were performed on samples that were terminated after a reaction over night which is not conductive for receiving results on \gls{RAFT} active polymers. For this, the experiment would need to be repeated and terminated after a shorter reaction time. It is yet conductive enough to give an idea on how to choose the conditions: the \gls{NMR} show that higher reaction temperatures should be chosen to obtain higher conversion rates. Between solution and bulk polymerization, both seem to be similar in quality of results, which is why the concentration should be chosen depending on the required experiment.
 	\subsection{Variation of \glsentrytitlecase{RAFT}{long} agents}
-	The next step of this work was to test a variety of \gls{RAFT} agents for the homopolymerization of \gls{LpMe}. For this, \gls{MMPDT} was chosen again to test reproducability, \gls{CPBT} (\autoref{fig:CPBT}) to compare the results of thermal initiation over the photo-initiation demonstrated by K. \citeauthor{lee_controlled_2025}, and \gls{CPDT} (\autoref{fig:CPDT}) as a new \gls{RAFT} agent.\cite{lee_controlled_2025}
+	The next step of this work was to test a variety of \gls{RAFT} agents for the homopolymerization of \gls{LpMe}. For this, \gls{MMPDT} was chosen again to test reproducability, \gls{CPBT} (\autoref{fig:CPBT}) to compare the results of thermal initiation over the photo-initiation demonstrated by K. \citeauthor{lee_controlled_2025}, and \gls{CPDT} (\autoref{fig:CPDT}) as a new \gls{RAFT} agent. The stochiometry and the procedure were similar to the one from \autoref{subsection:MMPDT}, with the exception of stopping the reaction after \SI{180}{\minute} by precipitation in n-hexane.\cite{lee_controlled_2025}
+	\begin{table}[H]
+		\centering
+		\caption[Stochiometry of used chemicals for \glsxtrshort{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.]{\centering Stochiometry of used chemicals for \glsxtrfull{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.}
+		\label{tab:RAFT_var}
+		\begin{tabular}{|c|cccc|}
+			\hline
+			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [µL]} \\ \hline
+			\glsxtrshort{LpMe} & \multicolumn{1}{c|}{50} & \multicolumn{1}{c|}{0.882} & \multicolumn{1}{c|}{4.00} & 780 \\ \hline
+			\glsxtrshort{V70} & \multicolumn{1}{c|}{0.16} & \multicolumn{1}{c|}{\num{4e-3}} & \multicolumn{1}{c|}{0.013} & - \\ \hline
+			\glsxtrshort{MMPDT} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.030} & \multicolumn{1}{c|}{0.08} & 30.0 \\ \hhline{|=|=|=|=|=|}
+			\glsxtrshort{LpMe} & \multicolumn{1}{c|}{50} & \multicolumn{1}{c|}{0.882} & \multicolumn{1}{c|}{4.00} & 780 \\ \hline
+			\glsxtrshort{V70} & \multicolumn{1}{c|}{0.20} & \multicolumn{1}{c|}{\num{5e-3}} & \multicolumn{1}{c|}{0.016} & - \\ \hline
+			\glsxtrshort{CPBT} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.018} & \multicolumn{1}{c|}{0.08} & 15.4 \\ \hhline{|=|=|=|=|=|}
+			\glsxtrshort{LpMe} & \multicolumn{1}{c|}{50} & \multicolumn{1}{c|}{0.882} & \multicolumn{1}{c|}{4.00} & 780 \\ \hline
+			\glsxtrshort{V70} & \multicolumn{1}{c|}{0.08} & \multicolumn{1}{c|}{\num{2e-3}} & \multicolumn{1}{c|}{0.006} & - \\ \hline
+			\glsxtrshort{CPDT} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.028} & \multicolumn{1}{c|}{0.08} & 28.0 \\ \hhline{|=|=|=|=|=|}
+			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{40} \\ \hline
+		\end{tabular}
+	\end{table}\noindent
+	The conversions and the respective linearized plots can be found in \autoref{fig:RAFT_var_conversion} and \autoref{tab:RAFT_var_conversion}. It is interesting to see for the polymerization with \gls{MMPDT} that the conversions have a large difference between the first and second reaction. This might be caused by insufficient homogeneity during the bulk polymerization. For the polymerization with \gls{CPBT} in comparison with the literature results, this \gls{RAFT} agent shows comapartively low conversions over other \gls{CTA}s. Even though the work by K. \citeauthor{lee_controlled_2025} displays a conversion of \SI{27}{\percent} after a reaction time of \SI{24}{\hour}, there are likely significantly less active endgroups within that experiment. The results of the polymerization with \gls{CPDT} display the effects of the variation of the Z- and R-group between the other two used \gls{RAFT} agents nicely. Interestingly, with all \gls{RAFT} agents the conversion is significantly lower after \SI{180}{\minute} over the measurements of \SI{120}{\minute}. Inomogeneity is an unlikely cause for all three experiments, especially as the resulting conversions are relatively similar. Further investigation would be needed to try and repeat and explain these results. With the results from these, as well as the experiments from \autoref{subsection:MMPDT}, further \gls{RAFT} polymerizations should use \gls{MMPDT} as a \gls{CTA}.
 	\section{Chain Extension \& \glsentrytitlecase{PISA}{long} with \glsentrytitlecase{LpMe}{long} and \glsentrytitlecase{DMAA}{long}}
-	PISA
-	Chain extension LpMe + DMAA
-	Chain extension DMAA + LpMe
-	\chapter{Summary \& Outlook}
-	
+	\subsection{Polymerization of \glsentrytitlecase{DMAA}{long}}
+	For the polymerization of \gls{DMAA} via \gls{RAFT} polymerization for a hydrophilic first block, the kinetics of the reaction needed to be determined, so that conversions could be targeted.
+	\begin{table}[H]
+		\centering
+		\caption[Stochiometry of used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{short}.]{\centering Stochiometry of used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{long}.}
+		\label{tab:pDMAA}
+		\begin{tabular}{|c|cccc|}
+			\hline
+			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [mL]} \\ \hline
+			\gls{DMAA} & \multicolumn{1}{c|}{71} & \multicolumn{1}{c|}{0.636} & \multicolumn{1}{c|}{6.42} & 0.660 \\ \hline
+			\gls{MMPDT} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.034} & \multicolumn{1}{c|}{0.09} & 0.0338 \\ \hline
+			\glsxtrshort{AIBN} & \multicolumn{1}{c|}{0.1} & \multicolumn{1}{c|}{\num{1.5e-3}} & \multicolumn{1}{c|}{0.009} & - \\ \hline
+			Anisole & \multicolumn{1}{c|}{150} & \multicolumn{1}{c|}{1.465} & \multicolumn{1}{c|}{13.55} & 1.480 \\ \hhline{|=|=|=|=|=|}
+			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{70} \\ \hline
+		\end{tabular}
+	\end{table}\newpage\noindent
+	All chemicals have been mixed and degassed for \SI{20}{\minute}. The solution was then put onto a hot plate at \SI{70}{\degreeCelsius} and stirred. During the reaction time, samples were taken for the \gls{NMR} analysis every \SI{10}{\minute} during the first half hour, and afterwards every \SI{30}{\minute}. The NMR was measured in \gls{CDCl3} with 10~wt\% \gls{MeHQ}. With these measurements, the conversion could be determined and is displayed in \autoref{fig:pDMAA_kinetics}. According to this, for a targeted conversion of \SI{70}{\percent} a reaction time of \SI{50}{\minute} is necessary. \\
+	P(\gls{DMAA}) was synthesized twice - once according to the amounts in \autoref{tab:pDMAA}, from which the \gls{SEC} is displayed in \autoref{fig:SEC_pDMAA1808}. The second synthesis was performed with double the amounts and the \gls{SEC} is displayed in \autoref{fig:SEC_pDMAA0309}. As visible in \autoref{tab:pDMAA_Kennzahlen}, the \gls{dispersity} becomes higher in the doubled synthesis and the molar weight decreases. This indicates lower conversion rates with higher scaled reaction volumes which is to be expected.
+	\subsection{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+	With the hydrophilic block synthesized, \gls{PISA} was attempted as a first experiment. 
+	\subsection{Chain extension in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	\subsection{Chain extension in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+
 	\newpage
 	\printnoidxglossary[type=acronym]
 	\listoffigures
@@ -521,7 +560,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/B_A_20_40_conversion.png}
-		\caption[Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{short} polymerization of \glsentrytitlecase{LpMe}{short} with \glsentrytitlecase{MMPDT}{short}.]{Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{long} polymerization of \glsentrytitlecase{LpMe}{long} with \glsentrytitlecase{MMPDT}{long}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\caption[Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{short} polymerization of \glsentrytitlecase{LpMe}{short} with \glsentrytitlecase{MMPDT}{short}.]{\centering Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{long} polymerization of \glsentrytitlecase{LpMe}{long} with \glsentrytitlecase{MMPDT}{long}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
 		\label{fig:A_B_conversion}
 	\end{figure}\newpage
 	\subsection*{Variation of \glsentrytitlecase{RAFT}{long} agents for polymerization of \glsentrytitlecase{LpMe}{long}}
@@ -529,12 +568,13 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/RAFT_agents_conversion_180.png}
-		\caption[Linearized conversions for the different \glsentrytitlecase{RAFT}{short} agents for the polymerization of \glsentrytitlecase{LpMe}{short}.]{Linearized conversions for the different \glsentrytitlecase{RAFT}{long} agents for the bulk polymerization of \glsentrytitlecase{LpMe}{long} at \SI{40}{\degreeCelsius}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\caption[Linearized conversions for the different \glsentrytitlecase{RAFT}{short} agents for the polymerization of \glsentrytitlecase{LpMe}{short}.]{\centering Linearized conversions for the different \glsentrytitlecase{RAFT}{long} agents for the bulk polymerization of \glsentrytitlecase{LpMe}{long} at \SI{40}{\degreeCelsius}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
 		\label{fig:RAFT_var_conversion}
 	\end{figure}
 	\begin{table}[H]
 		\centering
-		\caption[Conversions of the different \glsentrytitlecase{RAFT}{short} agents.]{Conversions of the different \glsentrytitlecase{RAFT}{long} agents from \autoref{fig:A_B_conversion} and \ref{fig:RAFT_var_conversion}.}
+		\caption[Conversions of the different \glsentrytitlecase{RAFT}{short} agents.]{\centering Conversions of the different \glsentrytitlecase{RAFT}{long} agents from \autoref{fig:A_B_conversion} and \ref{fig:RAFT_var_conversion}.}
+		\label{tab:RAFT_var_conversion}
 		\begin{tabular}{|c|cccc|}
 			\hline
 			& \multicolumn{2}{c|}{\textbf{\glsxtrshort{MMPDT}}} & \multicolumn{1}{c|}{\textbf{\glsxtrshort{CPBT}}} & \textbf{\glsxtrshort{CPDT}} \\ \hline
@@ -545,6 +585,19 @@
 			180 & \multicolumn{2}{c|}{10} & \multicolumn{1}{c|}{7} & 4 \\ \hline
 		\end{tabular}
 	\end{table}\newpage
+	\subsection*{Poly(\glsentrytitlecase{DMAA}{long})}
+	\addcontentsline{toc}{subsection}{Poly(\glsentrytitlecase{DMAA}{long})}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=\textwidth]{Graphs/NMR/Kinetics_pDMAA.png}
+		\caption[Linearized conversions for the solution polymerization of \glsentrytitlecase{DMAA}{short}.]{\centering Linearized conversions for the solution polymerization of of \glsentrytitlecase{DMAA}{long} at \SI{70}{\degreeCelsius}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\label{fig:pDMAA_kinetics}
+	\end{figure}
+	\newpage
+	\subsection*{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+	\addcontentsline{toc}{subsection}{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+	
+	\newpage
 	\section*{\glsentrytitlecase{SEC}{long}}
 	\addcontentsline{toc}{section}{\glsentrytitlecase{SEC}{long}}
 	\subsection*{Variation of Conditions for \glsentrytitlecase{MMPDT}{short}}
@@ -569,8 +622,40 @@
 	\end{tabular}
 \end{table}
 \newpage
-\section*{\glsentrytitlecase{MALDI}{long} measurements}
-\addcontentsline{toc}{section}{\glsentrytitlecase{MALDI}{long}}
+\subsection*{Poly(\glsentrytitlecase{DMAA}{long})}
+\addcontentsline{toc}{subsection}{Poly(\glsentrytitlecase{DMAA}{long})}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/pDMAA_1808_scaled.png}
+	\caption[\glsentrytitlecase{SEC}{short} of the p(\glsentrytitlecase{DMAA}{short}) synthesis on 18.08.2026.]{\centering\glsentrytitlecase{SEC}{long} of the Poly(\glsentrytitlecase{DMAA}{long}) synthesis on 18.08.2026.}
+	\label{fig:SEC_pDMAA1808}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/pDMAA_0309_scaled.png}
+	\caption[\glsentrytitlecase{SEC}{short} of the p(\glsentrytitlecase{DMAA}{short}) synthesis on 03.09.2026.]{\centering\glsentrytitlecase{SEC}{long} of the Poly(\glsentrytitlecase{DMAA}{long}) synthesis on 03.09.2026.}
+	\label{fig:SEC_pDMAA0309}
+\end{figure}
+\begin{table}[H]
+	\centering
+	\caption{\gls{Mw}, \gls{Mn} and \gls{dispersity} of the corresponding chromatogram from \autoref{fig:SEC_pDMAA1808} and \ref{fig:SEC_pDMAA0309}.}
+	\label{tab:pDMAA_Kennzahlen}
+	\begin{tabular}{|c|cc|}
+		\hline
+		& \multicolumn{2}{c|}{pDMAA} \\ \hline
+		& \multicolumn{1}{c|}{18.08.2026} & 03.09.2026 \\ \hline
+		\gls{Mn} & \multicolumn{1}{c|}{5593} & 3216 \\ \hline
+		\gls{Mw} & \multicolumn{1}{c|}{6508} & 4078 \\ \hline
+		\gls{dispersity} & \multicolumn{1}{c|}{1.164} & 1.268 \\ \hline
+	\end{tabular}
+\end{table}
+\newpage
+\subsection*{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+\addcontentsline{toc}{subsection}{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+
+\newpage
+\section*{\glsentrytitlecase{MALDI}{long} Measurements}
+\addcontentsline{toc}{section}{\glsentrytitlecase{MALDI}{long} Measurements}
 \subsection*{Variation of Conditions for \glsentrytitlecase{MMPDT}{short}}
 \addcontentsline{toc}{subsection}{Variation of Conditions for \glsentrytitlecase{MMPDT}{short}}
 \begin{figure}[H]
@@ -582,19 +667,69 @@
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_A40.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}.]{Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
 	\label{fig:MALDI_A40}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_B20.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at room temperature.]{Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at room temperature, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at room temperature.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at room temperature, including identified endgroups.}
 	\label{fig:MALDI_B20}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_B40.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}.]{Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
 	\label{fig:MALDI_B40}
 \end{figure}\noindent
+\subsection*{Variation of \glsentrytitlecase{RAFT}{long} agents for polymerization of \glsentrytitlecase{LpMe}{long}}
+\addcontentsline{toc}{subsection}{Variation of \glsentrytitlecase{RAFT}{long} agents for polymerization of \glsentrytitlecase{LpMe}{long}}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_MMPDT1.PNG}
+	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\label{fig:MALDI_MMPDT1}
+\end{figure}\noindent
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_MMPDT2.PNG}
+	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\label{fig:MALDI_MMPDT2}
+\end{figure}\noindent
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPDT1.PNG}
+	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\label{fig:MALDI_CPDT1}
+\end{figure}\noindent
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPDT2.PNG}
+	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\label{fig:MALDI_CPDT2}
+\end{figure}\noindent
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPBT.PNG}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPBT}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPBT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\label{fig:MALDI_CPBT}
+\end{figure}\newpage
+\section*{\glsentrytitlecase{DLS}{long} Measurements}
+\addcontentsline{toc}{section}{\glsentrytitlecase{DLS}{long} Measurements}
+\subsection*{Poly(\glsentrytitlecase{DMAA}{long})}
+\addcontentsline{toc}{subsection}{Poly(\glsentrytitlecase{DMAA}{long})}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/DLS/pDMAA_size_scaled.png}
+	\caption[Results of the \glsentrytitlecase{DLS}{short} analysis of p(\glsentrytitlecase{DMAA}{short}).]{\centering Results of the \glsentrytitlecase{DLS}{long} analysis of Poly(\glsentrytitlecase{DMAA}{long}), synthesized on 18.08.2026.}
+	\label{fig:DLS_pDMAA}
+\end{figure}\newpage
+\subsection*{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+\addcontentsline{toc}{subsection}{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/DLS/all_scaled.png}
+	\caption[Results of the \glsentrytitlecase{DLS}{short} analysis of the \glsentrytitlecase{PISA}{short} of p(\glsentrytitlecase{DMAA}{short}-\textit{b}-\glsentrytitlecase{LpMe}{short}).]{\centering Results of the \glsentrytitlecase{DLS}{long} analysis of the \glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}-\textit{b}-\glsentrytitlecase{LpMe}{long}).}
+	\label{fig:DLS_PISA}
+\end{figure}
 \end{document}
