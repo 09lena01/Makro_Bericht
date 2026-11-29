@@ -5,11 +5,18 @@
 \contentsline {table}{\numberline {3.1}{\ignorespaces Used chemicals and duration for Fischer esterification at room temperature with methanol.}}{11}{table.3.1}%
 \contentsline {table}{\numberline {3.2}{\ignorespaces Used chemicals and duration for Fischer esterification at \SI {80}{\degreeCelsius } with methanol.}}{11}{table.3.2}%
 \contentsline {table}{\numberline {3.3}{\ignorespaces Used chemicals and duration for Steglich esterification at room temperature with methanol.}}{13}{table.3.3}%
-\contentsline {table}{\numberline {3.4}{\ignorespaces Stochiometry of used chemicals for \glsxtrshort {RAFT} polymerization at room temperature with \glsxtrshort {MMPDT}.}}{14}{table.3.4}%
-\contentsline {table}{\numberline {3.5}{\ignorespaces Stochiometry of used chemicals for \glsxtrshort {RAFT} polymerization at \SI {40}{\degreeCelsius } with \glsxtrshort {MMPDT}.}}{14}{table.3.5}%
-\contentsline {table}{\numberline {3.6}{\ignorespaces Stochiometry of used chemicals for \glsxtrshort {RAFT} polymerization at \SI {40}{\degreeCelsius } with different \glsxtrshort {RAFT} agents.}}{16}{table.3.6}%
-\contentsline {table}{\numberline {3.7}{\ignorespaces Stochiometry of used chemicals for solution polymerization at \SI {70}{\degreeCelsius } of \@glsentrytitlecase {DMAA}{short}.}}{16}{table.3.7}%
-\contentsline {table}{\numberline {A8}{\ignorespaces Conversions of the different \@glsentrytitlecase {RAFT}{short} agents.}}{A7}{table.3.8}%
-\contentsline {table}{\numberline {A9}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_A_B_total}.}}{A10}{table.3.9}%
-\contentsline {table}{\numberline {A10}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_pDMAA1808} and \ref {fig:SEC_pDMAA0309}.}}{A12}{table.3.10}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Used chemicals for \glsxtrshort {RAFT} polymerization at room temperature with \glsxtrshort {MMPDT}.}}{14}{table.3.4}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Used chemicals for \glsxtrshort {RAFT} polymerization at \SI {40}{\degreeCelsius } with \glsxtrshort {MMPDT}.}}{14}{table.3.5}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Used chemicals for \glsxtrshort {RAFT} polymerization at \SI {40}{\degreeCelsius } with different \glsxtrshort {RAFT} agents.}}{16}{table.3.6}%
+\contentsline {table}{\numberline {3.7}{\ignorespaces Used chemicals for solution polymerization at \SI {70}{\degreeCelsius } of \@glsentrytitlecase {DMAA}{short}.}}{16}{table.3.7}%
+\contentsline {table}{\numberline {3.8}{\ignorespaces Used chemicals for \@glsentrytitlecase {PISA}{short} of p(\@glsentrytitlecase {DMAA}{short}) and \@glsentrytitlecase {LpMe}{short}.}}{17}{table.3.8}%
+\contentsline {table}{\numberline {3.9}{\ignorespaces Used chemical for the degradation of the nanoparticles the \@glsentrytitlecase {PISA}{short} with \@glsentrytitlecase {TCEP}{short}.}}{18}{table.3.9}%
+\contentsline {table}{\numberline {3.10}{\ignorespaces Used chemicals for \@glsentrytitlecase {CE}{short} of p(\@glsentrytitlecase {DMAA}{short}) with \@glsentrytitlecase {LpMe}{short}.}}{18}{table.3.10}%
+\contentsline {table}{\numberline {A1}{\ignorespaces Conversions of the different \@glsentrytitlecase {RAFT}{short} agents.}}{A7}{table.3.1}%
+\contentsline {table}{\numberline {A2}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_A_B_total}.}}{A11}{table.3.2}%
+\contentsline {table}{\numberline {A3}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_pDMAA1808} and \ref {fig:SEC_pDMAA0309}.}}{A13}{table.3.3}%
+\contentsline {table}{\numberline {A4}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_PISA}.}}{A14}{table.3.4}%
+\contentsline {table}{\numberline {A5}{\ignorespaces Results on the \@glsentrytitlecase {DLS}{short} analysis of p(\@glsentrytitlecase {DMAA}{short}) from \autoref {fig:DLS_pDMAA}.}}{A20}{table.3.5}%
+\contentsline {table}{\numberline {A6}{\ignorespaces R\textsubscript {z} and \@glsentrytitlecase {PDI}{short} of the \@glsentrytitlecase {DLS}{short} measurements for the \@glsentrytitlecase {PISA}{short} experiment from \autoref {fig:DLS_PISA}.}}{A21}{table.3.6}%
+\contentsline {table}{\numberline {A7}{\ignorespaces R\textsubscript {z} of the \@glsentrytitlecase {DLS}{short} measurements for the degradation experiment from \autoref {fig:DLS_PISA_deg1} and \ref {fig:DLS_PISA_deg20}.}}{A23}{table.3.7}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
