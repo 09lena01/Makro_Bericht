@@ -59,7 +59,7 @@
 \newacronym[sort=eta]{eta}{\ensuremath{\eta}}{dynamic viscosity}
 \newacronym[sort=n]{n}{\ensuremath{n}}{refractive index}
 \newacronym{SEC}{SEC}{size-exclusion chromatography}
-\newacronym{MALDI}{MALDI-ToF-MS}{matrix assisted laser desorption/ ionization time of flight mass spectrometry}
+\newacronym{MALDI}{MALDI-ToF-MS}{matrix-assisted laser desorption / ionization time of flight mass spectrometry}
 \newacronym{NMR}{NMR}{nuclear magnetic resonance}
 \newacronym{DOSY}{DOSY}{diffusion-ordered spectroscopy}
 \newacronym{TCEP}{TCEP-HCl}{tris(2-carboxyethyl)phosphine hydrochloride salt}
@@ -75,8 +75,8 @@
 \newacronym{CPBT}{CPBT}{2-cyano-2-propyl benzodithioate}
 \newacronym{MMPDT}{MMPDT}{methyl 2-(dodecylthiocarbonothioylthio)-2-methylpropionate}
 \newacronym{MeHQ}{MeHQ}{4-methoxyphenol}
-\newacronym[sort=Mn]{Mn}{\ensuremath{M_n}}{number average molar mass}
-\newacronym[sort=Mw]{Mw}{\ensuremath{M_w}}{mass average molar mass}
+\newacronym[sort=Mn]{Mn}{\ensuremath{M_n}}{number-average molar mass}
+\newacronym[sort=Mw]{Mw}{\ensuremath{M_w}}{mass-average molar mass}
 \newacronym[sort=Disp]{dispersity}{\textit{Đ}}{dispersity}
 \newacronym{HHU}{HHU}{Heinrich-Heine University}
 \newacronym{LpMe}{LpMe}{methyl lipoate}
@@ -87,7 +87,7 @@
 \newacronym{ROP}{ROP}{ring-opening polymerization}
 \newacronym{DMAP}{DMAP}{4-dimethylaminopyridine}
 \newacronym{RDRP}{RDRP}{reversible-deactivation radical polymerization}
-\newacronym{FRP}{FRP}{free radical polymerizaion}
+\newacronym{FRP}{FRP}{free radical polymerization}
 \newacronym{IUPAC}{IUPAC}{International Union of Pure and Applied Chemistry}
 \newacronym{CTA}{CTA}{chain-transfer agent}
 \newacronym{DTT}{DTT}{dithiothreitol}
@@ -98,6 +98,7 @@
 \newacronym{AIBN}{AIBN}{azobisisobutyronitrile}
 \newacronym{VA-044}{VA-044}{2,2'-azobis[2-(2-imidazolin-2-yl)propane]dihydrochloride}
 \newacronym{CE}{CE}{chain extension}
+\newacronym{TMS}{TMS}{tetramethylsilane}
 
 
 \DeclareSIUnit\year{yr}
@@ -120,17 +121,16 @@
 		\includegraphics[width=0.7\linewidth]{"HHU_Logo_WortBildMarke.png"}
 		\vspace*{2cm}\\
 		{\LARGE\bfseries Report on the Research Internship:\\
-		Investigating RAFT-Polymerization and PISA on Poly(Lipoates)} \\
+		Investigating RAFT Polymerization and PISA on Poly(Lipoates)} \\
 		\vspace{15mm}
 		Faculty of Mathematics and Science\\
 		Heinrich Heine-University Düsseldorf\\
 		\vspace{10mm}
-		at the Chair of Macromolecular Chemistry, Düsseldorf
+		at the Institute of Macromolecular Chemistry, Düsseldorf
 		\vfill
 		by:\\
 		Lena-Marie Aßmann \\
 		\href{mailto:lena-marie.assmann@hhu.de}{lena-marie.assmann@hhu.de}\\
-		Student ID number: 3121504\\
 		\vspace{1cm}
 		as an Elective Module for the M. Sc. in Chemistry \\
 		\vspace{20mm}
@@ -148,19 +148,19 @@
 	\chapter{Introduction} \label{chapter:introduction}
 	\section{Lipoic Acid}
 	\subsection{General Background}
-	\Gls{LA} is a cyclic dithiol which is naturally occurring in both procaryotes and eukaryotes, and is displayed in \autoref{fig:LA_structure}. \Gls{LA} has antioxidant properties and is a cofactor in the citric acid cycle. Its chirality provides two enantiomers wherein the (\textit{R})-(+)-\gls{LA} is biologically active. The experimental data show a S-S bond length of \SI{205,3}{\pico\meter}. It has lipophilic properties and can undergo \gls{ROP} which is why it has been selected as a monomer for this work.\cite{smith_lipoic_2004,moura_lipoic_2015,rusu_vibrational_2022}
+	\Gls{LA} is a cyclic dithiol which is naturally occurring in both prokaryotes and eukaryotes, and is displayed in \autoref{fig:LA_structure}. \Gls{LA} has antioxidant properties and is a cofactor in the citric acid cycle. Its chirality provides two enantiomers wherein the (\textit{R})-(+)-\gls{LA} is biologically active. The experimental data show a S--S bond length of \SI{205,3}{\pico\meter}. It has lipophilic properties and can undergo \gls{ROP} which is why it has been selected as a monomer for this work.\cite{smith_lipoic_2004,moura_lipoic_2015,rusu_vibrational_2022}
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=0.4\textwidth]{Graphs/Lipoic_Acid.png}
 		\caption[Chemical Structure of racemic \glsentryshort{LA}.]{Chemical Structure of racemic \glsentryfull{LA}.}
 		\label{fig:LA_structure}
 	\end{figure}\noindent
-	The \gls{ROP} for \gls{LA} can be anionic, cationic or radical which is why storing \gls{LA} under UV protection and in the fridge is essential to prevent unwanted polymerization. Additionally, the carboxylic acid can be functionalized to obtain hyperbranched polymers.\cite{liu_architecture-controlled_2019,koelbl_greener_2025,tang_lipoates_2015,debnath_dual-degradable_2025,albanese_controlled-radical_2023}
+	\gls{LA} can undergo anionic, cationic or radical \gls{ROP} and should therefore be stored in the fridge and protected from UV light and to prevent unwanted polymerization. Additionally, the carboxylic acid can be functionalized to obtain hyperbranched polymers.\cite{liu_architecture-controlled_2019,koelbl_greener_2025,tang_lipoates_2015,debnath_dual-degradable_2025,albanese_controlled-radical_2023}
 	\subsection{Esterification} \label{subsection:esterification}
 	To prevent ionization of the carboxylic acid and therefore unwanted polymerization, esterification is a method to modify the molecule in a minor way to retain most of its chemical properties for \gls{ROP}, but without the carboxylic acid. With \gls{LA}, the chosen mechanisms are either Fischer or Steglich esterification.\\
-	The Fischer esterification is an acid catalyzed esterification under reflux. As a solvent, the alcohol is often used in excess. Here, the carbonyl group is activated by the catalyst and attacked by the nucleophilic alcohol. Water is eliminated after the alcohol addition which results in the ester.\cite{mannu_fischer-speier_2024}\\
-	Alternatively, the Steglich esterification operates with a carbodiimide as a coupling agent at low temperatures between \SIrange{0}{20}{\degreeCelsius} and often \gls{DMAP} as an organocatalyst. Traditionally, \gls{DCM}, \gls{DMF}, \gls{THF} or acetonitrile are used as a solvent.\cite{munawar_steglich_2024,jordan_solvent-reagent_2021}\\
-	For \gls{LA}, most esters for \gls{ROP} are the methyl or ethyl lipoate. The Steglich esterification has been the more reliable choice or this monomer, but most recently the Fischer esterification has been adapted for \gls{LA} for a more green synthesis.\cite{koelbl_greener_2025}
+	The Fischer esterification is an acid catalyzed esterification under reflux (\autoref{fig:esterification_overview}). As a solvent and reactant, the alcohol is often used in excess. Here, the carbonyl group is activated by the catalyst and attacked by the nucleophilic alcohol. Water is eliminated after the alcohol addition which results in the ester.\cite{mannu_fischer-speier_2024}\\
+	Alternatively, the Steglich esterification operates with a carbodiimide as a coupling agent at low tempera{-}tures between \SIrange{0}{20}{\degreeCelsius} and often \gls{DMAP} as an organocatalyst. Traditionally, \gls{DCM}, \gls{DMF}, \gls{THF} or acetonitrile are used as a solvent.\cite{munawar_steglich_2024,jordan_solvent-reagent_2021}\\
+	For \gls{LA}, most esters for \gls{ROP} are the methyl or ethyl lipoate. The Steglich esterification has been the more reliable choice for this monomer, but most recently the Fischer esterification has been adapted for \gls{LA} for a more green synthesis.\cite{koelbl_greener_2025}
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/LpAlk_monomer_synthesis.png}
@@ -168,15 +168,15 @@
 		\label{fig:esterification_overview}
 	\end{figure}
 	\subsection{Degradation of Poly(Lipoate)s}
-	The polymers of lipoic acid derivatives that can be obtained via \gls{ROP} are connected via disulfide bonds which makes them susceptible to depolymerization by reaction with reducing agents. These commonly chosen reducing agents for poly(lipoate)s are \gls{DTT} or \gls{TCEP} and result in the cleavage of the disulfides and obtaining the dithiol. The \gls{DTT} can be used to mimic intracellular and therefore aqueous conditions. \gls{TCEP} on the other hand is used in organic solvents. \cite{albanese_controlled-radical_2023,debnath_dual-degradable_2025,yang_radical_2026}
+	The polymers of lipoic acid derivatives that can be obtained \textit{via} \gls{ROP} are connected \textit{via} disulfide bonds which makes them susceptible to depolymerization by reaction with reducing agents. These commonly chosen reducing agents for poly(lipoate)s are \gls{DTT} or \gls{TCEP} and result in the cleavage of the disulfides and obtaining the dithiol. The \gls{DTT} can be used to mimic intracellular conditions. \gls{TCEP} on the other hand is used in organic solvents. \cite{albanese_controlled-radical_2023,debnath_dual-degradable_2025,yang_radical_2026}
 	\section{\glsentrytitlecase{RAFT}{long} Polymerization}
 	\subsection{General Background}
-	Radical polymerizations can have different approaches, with the \gls{FRP} as the most basic option, which results in high \gls{dispersity} due to recomination or disproportionation during the termination step. On the other hand, \gls{RDRP} takes a different approach. With names, which are discouraged by the \gls{IUPAC}, like "controlled" radical polymerization or pseudo-living polymerization the nature of these mechanisms become clear: the \glsxtrlong{dispersity} is in a narrow range as it is in real living polymerizations, such as anionic or cationic ones. Most \gls{RDRP} happen with an equilibrium which often results in dormant states, so that \gls{CE}s become possible.\cite{shipp_reversible-deactivation_2011,jenkins_terminology_2009}\\
-	One example for \gls{RDRP} reactions is \gls{RAFT} polymerization. It operates with a \gls{CTA} which has a stabilizing group to maintain equilibria. The initiation can be through chemical, thermal or photo initiation, depending on the \gls{RAFT} agent and the schematic \gls{RAFT} mechanism is depicted in \autoref{fig:RAFT_mechanism}.\cite{moad_fundamentals_2021}
+	Radical polymerizations can have different approaches, with the \gls{FRP} as the most basic option, which results in high \gls{dispersity} due to recombination or disproportionation during the termination step. On the other hand, \gls{RDRP} takes a different approach. With names, which are discouraged by the \gls{IUPAC}, like "controlled" radical polymerization or pseudo-living polymerization the nature of these mechanisms become clear: the \glsxtrlong{dispersity} is in a narrow range as it is in real living polymerizations, such as anionic or cationic ones. Most \gls{RDRP} processes involve an equilibrium which often results in dormant states, so that \gls{CE}s become possible.\cite{shipp_reversible-deactivation_2011,jenkins_terminology_2009}\\
+	One example for \gls{RDRP} reactions is \gls{RAFT} polymerization. It operates with a \gls{CTA} which has a stabilizing group to maintain equilibria. Depending on the RAFT agent, chemical, thermal or photo initiaion is possible. The schematic \gls{RAFT} mechanism is depicted in \autoref{fig:RAFT_mechanism}.\cite{moad_fundamentals_2021}
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=.8\textwidth]{Graphs/RAFT_Mechanism.jpg}
-		\caption[Visualization of addition and fragmentation of the \gls{RAFT} mechanism.]{Visualization of addition and fragmentation of the \gls{RAFT} mechanism.\cite{moad_fundamentals_2021}}
+		\includegraphics[width=.75\textwidth]{Graphs/RAFT_Mechanism.jpg}
+		\caption[Visualization of addition and fragmentation of the \gls{RAFT} mechanism.]{Visualization of addition and fragmentation of the \gls{RAFT} mechanism, taken from \citeauthor{moad_fundamentals_2021}.\cite{moad_fundamentals_2021}}
 		\label{fig:RAFT_mechanism}
 	\end{figure}\noindent
 	The general structure of the \gls{CTA} is depicted in \autoref{fig:RAFT_agent}. The basic structure is composed of a thiocarbonylthio group with varying stabilizing ("Z") and leaving ("R") groups. The kinetics for the addition of propagating radicals and the fragmentaion of intermediate radicals can be altered by the stabilizing group, whereas the leaving group is responsible for the partition coefficient and needs to be able to reinitiate the polymerization. The partition coefficient gives insight on intermediate radicals preferring to return to starting materials or fragment to products.\cite{keddie_raft_2012}
@@ -189,39 +189,39 @@
 	A wide variety of Z- and R-groups have been tested in \gls{RAFT} agents for commonly used monomers. \autoref{fig:RAFT_ZR} shows the compatibility for these monomers and can be used as a guide to select the correct \gls{CTA}. Due to the nature of \gls{RDRP}, \gls{CE}s for copolymers can be performed, but the compatibility of the \gls{RAFT} agents with the different monomers needs to be accounted for.
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=.9\textwidth]{Graphs/RAFT_agents.png}
-		\caption[Stabilizing and leaving groups for \gls{RAFT} agents and their compatibility with monomers.]{Different stabilizing and leaving groups for \gls{RAFT} agents and their compatibility with common monomers.\cite{noauthor_lets_nodate}}
+		\includegraphics[width=.8\textwidth]{Graphs/RAFT_agents.png}
+		\caption[Stabilizing and leaving groups for \gls{RAFT} agents and their compatibility with monomers.]{Different stabilizing and leaving groups for \gls{RAFT} agents and their compatibility with common monomers, taken from \citetitle{noauthor_lets_nodate}.\cite{noauthor_lets_nodate}}
 		\label{fig:RAFT_ZR}
 	\end{figure}
 	\subsection{Application to Lipoates}
-	The suitability of leaving and stabilizing groups from \autoref{fig:RAFT_ZR} is for common monomers and for similar structures estimates based on the trend can be made. As dithiols are not part of the more default monomers, it is difficult to predict their reactivity with \gls{CTA}. Finding suitable \gls{RAFT} agents has been part of more recent research and is an ongoing process. For homopolymers, the work by K. \citeauthor{lee_controlled_2025} showed a small variety of tested \gls{CTA} for photo-initiated \gls{RAFT} polymerization of lipoates. D. \citeauthor{lee_light-mediated_2026}'s work tested three different \gls{RAFT} agents for copolymerization of \gls{LA} via photo-initiation. \cite{lee_light-mediated_2026,lee_controlled_2025}
+	The suitability of leaving and stabilizing groups from \autoref{fig:RAFT_ZR} is for common monomers and for similar structures estimates based on the trend can be made. As dithiols are not part of the more standard monomers, it is difficult to predict their reactivity with a \gls{CTA}. Finding suitable \gls{RAFT} agents has been part of more recent research and is an ongoing process. For homopolymers, the work by K. \citeauthor{lee_controlled_2025} showed a small variety of tested \gls{CTA} for photo-initiated \gls{RAFT} polymerization of lipoates.\cite{lee_controlled_2025} The work by D. \citeauthor{lee_light-mediated_2026} tested three different \gls{RAFT} agents for copolymerization of \gls{LA} \textit{via} photo initiation. \cite{lee_light-mediated_2026}
 	\section{\glsentrytitlecase{PISA}{long}}
 	\subsection{General Background}
-	\Gls{PISA} describes the assembly of amphiphilic block copolymers upon polymerization in solvent, which usually is water. The assembly of the block copolymers then result in the formation of nano-structures which can occur in different morphologies, depending on the lengths of the different blocks amongst other factors. The procedure is shown in \autoref{fig:PISA}: a hydrophilic polymer with a "living" endgroup -- an endgroup that allows \gls{CE} and is compatible with the second monomer-- is in solution with a monomer which is either hydrophobic for which emulsion polymerization is needed, or a monomer with a corresponding hydrophobic polymer which would result in dispersion polymerization. As the chain chain grows, the amphiphilic character of the block copolymer increases until it eventually self-assembles into a particle. \cite{charleux_polymerization-induced_2012,liu_polymerization_2020,doncom_dispersity_2017}
+	\Gls{PISA} describes the assembly of amphiphilic block copolymers upon polymerization in solvent, which usually is water. The assembly of the block copolymers then results in the formation of nanocale structures which can occur in different morphologies, depending on the lengths of the different blocks among other factors. The procedure is shown in \autoref{fig:PISA}: a hydrophilic polymer with a "living" end group -- an end group that allows \gls{CE} and is compatible with the second monomer -- is in solution with a monomer which is either hydrophobic for which emulsion polymerization is needed, or a monomer with a corresponding hydrophobic polymer which would result in dispersion polymerization. As the chain grows, the amphiphilic character of the block copolymer increases until it eventually self-assembles into a particle. \cite{charleux_polymerization-induced_2012,liu_polymerization_2020,doncom_dispersity_2017}
 	\begin{figure}[H]
 		\centering
-		\includegraphics[width=.55\textwidth]{Graphs/PISA_scheme.png}
-		\caption[Schematic depiction of the reaction steps for \glsxtrshort{PISA}.]{Schematic depiction of the reaction steps for \glsxtrfull{PISA}. \cite{charleux_polymerization-induced_2012}}
+		\includegraphics[width=.5\textwidth]{Graphs/PISA_scheme.png}
+		\caption[Schematic depiction of the reaction steps for \glsxtrshort{PISA}.]{Schematic depiction of the reaction steps for \glsxtrfull{PISA}. \cite{charleux_polymerization-induced_2012}, taken from \citeauthor{charleux_polymerization-induced_2012}}
 		\label{fig:PISA}
 	\end{figure}
 	\subsection{Reverse Sequence \glsentrytitlecase{PISA}{long}}
-	Recent developments show a different approach for \gls{PISA}. Here, a hydrophobic polymer with a stabilizing endgroup for aqueous conditions is synthesized as the first step. This results in latex particles. By adding a second, hydrophilic monomer, \gls{CE} can be possible which leads to amphiphilic particles. \cite{ali_synthesis_2007,buksa_synthesis_2023}
+	Recent developments show a different approach for \gls{PISA}. Here, a hydrophobic polymer with a stabilizing end group for aqueous conditions is synthesized as the first step. This results in latex particles. By adding a second, hydrophilic monomer, \gls{CE} becomes possible which leads to amphiphilic particles. \cite{ali_synthesis_2007,buksa_synthesis_2023}
 	\chapter{Experimental}
 	\section{Methods}
-	Within this work a variety of methods have been used. In \autoref{chapter:introduction}, some of the theoretical background for the reactions has been displayed, whereas the focus lies on the analytical aspects in this chapter. Different instruments have been used for monitoring the reaction course, as well as the chemical and physical properties of the monomers and polymers. The following sections give more insight on the selected methods and for some of them a description of the handling of the analysis data to obtain or display results.\\
+	Within this work a variety of methods have been used. Different instruments have been used for monitoring the reaction course, as well as the chemical and physical properties of the monomers and polymers. The following sections give more insight on the selected methods and for some of them a description of the handling of the analysis data to obtain or display results.\\
 	For writing this report, the translation tool \citetitle{noauthor_deepl_nodate} has been used for formulaic purposes.\cite{noauthor_deepl_nodate}
 	\subsection{\glsentrytitlecase{SEC}{long}}
-	\Gls{SEC} is an analysis method to characterize polymers in regard to their molecular weight. This provides information on the molar mass distribution and characteristic values, such as the \gls{Mn}, \gls{Mw} and the \gls{dispersity}.\\
-	The measurements for the \gls{SEC} analysis were performed on the instruments within the Chair of Macromolecular Chemistry at \gls{HHU} according to the established procedure within the group. The majority of the measurements have been collected on the instrument with \gls{DMF} as a solvent, the remaining measurements have been made on the \gls{THF} instrument. The data has been exported as an ASCII file and plotted on OriginPro 2025 v10.2.
+	\Gls{SEC} is an analysis method to characterize polymers in regard to their molecular weight. This provides information on the molar mass distribution and characteristic values, such as the \gls{Mn}, \gls{Mw} and the \glsxtrfull{dispersity}.\\
+	The measurements for the \gls{SEC} analysis were performed on the instruments within the Institute of Macromolecular Chemistry at \gls{HHU} according to the established procedure within the group. The majority of the measurements have been collected on instrument A with \gls{DMF} as a solvent, the remaining measurements have been made on the \gls{THF} instrument (B). The data has been exported as an ASCII file and plotted on OriginPro 2025 v10.2.
 	\subsection{\glsentrytitlecase{NMR}{long}}
-	The technique \gls{NMR} spectroscopy can be used to determine the chemical composition, and by that also the purity, of chemicals, to obtain the conversion of a and monitor the polymerization reaction.\\
-	For the analysis, \textsuperscript{1}\textit{H}-\gls{NMR} measurements were performed by the \gls{CEMSA} on the \SI{600}{\mega\hertz} spectrometer. The results have been displayed and analyzed via the software MestReNova v17.0.1 which has been obtained through the chemistry department at Heinrich Heine University.\newpage
+	The technique \gls{NMR} spectroscopy can be used to determine the chemical composition, and by that also the purity, of chemicals, to obtain the conversion of and monitor the polymerization reaction.\\
+	For the analysis, \textsuperscript{1}\textit{H}-\gls{NMR} measurements were performed by the \gls{CEMSA} on the \SI{600}{\mega\hertz} spectrometer. The results have been displayed and analyzed \textit{via} the software MestReNova v17.0.1 which has been obtained through the chemistry department at Heinrich Heine University.\newpage
 	\subsubsection{\Glsentrylong{DOSY}}
-	\Gls{DOSY} is a form of \gls{NMR} spectroscopy wherein the different signals are measured as a function of their chemical shift as well as their \gls{Diffusion}. This allows the differentiation between different molecules within a mixture which makes it a powerful analysis for analyzing block copolymers. Within the \gls{CEMSA}, the measurments have been performed on the \SI{600}{\mega\hertz} Evo Neo spectrometer. For the analysis, the software TopSpin 5.0.0 Processing by Bruker has been used. The software can be acquired through the academic processing license on the Bruker website.\cite{noauthor_topspin_nodate}\\
-	The analysis of \gls{DOSY} spectra can be done the following way:
+	\Gls{DOSY} is a form of \gls{NMR} spectroscopy wherein the different signals are measured as a function of their chemical shift as well as their \gls{Diffusion}. This allows the differentiation between different molecules within a mixture, which makes it a powerful analysis for analyzing block copolymers. Within the \gls{CEMSA}, the measurements have been performed on the \SI{600}{\mega\hertz} Evo Neo spectrometer. For the analysis, the software TopSpin 5.0.0 Processing by Bruker has been used. The software can be acquired through the academic processing license on the Bruker website.\cite{noauthor_topspin_nodate}\\
+	The analysis of \gls{DOSY} spectra can be done in the following way:
 	\begin{enumerate}
 		\item Make a copy of the folder with the raw data
-		\item Navigate to "\textit{/pdata/1}" within the copied raw data folder and localize the file called "\textit{2rr}"
+		\item Navigate to "\textit{/pdata/1}" within the copied raw data folder and locate the file called "\textit{2rr}"
 		\item Open TopSpin
 		\item Drag and drop the file "\textit{2rr}" into TopSpin
 		\item Enter the following commands into the command line after the previous one is done:
@@ -235,13 +235,13 @@
 		\item TopSpin can be closed once the commands have been run and MestReNova can be opened
 		\item The edited folder with the data can be dragged and dropped into MestReNova
 		\item In the \textit{Stacked} tab, the button \textit{DOSY Plot} needs to be pressed
-		\item The display of the spectra can be edited via the \textit{Properties} window as usual
+		\item The display of the spectra can be edited \textit{via} the \textit{Properties} window as usual
 	\end{enumerate}\newpage
 	\subsection{\glsentrytitlecase{MALDI}{long}}
 	In order to receive information on the end groups of polymers, \gls{MALDI} can be measured by the \gls{CEMSA}. For this, the samples need to be in solution and an approximate molar mass is needed to set the measurement window. The concentration should be approximately \SI{1}{\milli\gram\per\milli\liter} and for the samples within this research work, \gls{THF} has been selected as a solvent.\\
 	The analysis of the \gls{MALDI} spectra can be done as follows:
 	\begin{enumerate}
-		\item Request the measurement data from the \gls{CEMSA}. This can be done via mail with specification of the measurement number which can be found on the handout result sheet
+		\item Request the measurement data from the \gls{CEMSA}. This can be done \textit{via} mail with specification of the measurement number which can be found on the handout result sheet
 		\item Copy the measurement data onto a USB stick and access the mass spectrometry computer within the Chair of Macromolecular Chemistry at \gls{HHU}
 		\item The following programs can be used to analyze \gls{MALDI} data of polymers:\\
 		\includegraphics[width=6cm]{MALDI_Auswertung/overview_programs.PNG}
@@ -249,19 +249,19 @@
 			\item flexAnalysis: Edit the peaklist
 			\begin{enumerate}
 				\item Open your measurement data under \textit{File -- Open}
-				\item The peak list can be edited in the tab \textit{Mass Liss}. \\
+				\item The peak list can be edited in the tab \textit{Mass List}. \\
 				\includegraphics[width=.75\linewidth]{MALDI_Auswertung/flexAnalysis_MassList.PNG}
-				\item In the tab \textit{Process} the spectra can be smoothed and a baseline can be substracted.\\ \includegraphics[width=.75\linewidth]{MALDI_Auswertung/flexAnalysis_Process.PNG}
-				\item The parameters of the peak detection can be edited via \textit{Method}. A script for analysis can also be created.\\ \includegraphics[width=.75\linewidth]{MALDI_Auswertung/flexAnalysis_Method.PNG}
+				\item In the tab \textit{Process} the spectra can be smoothed and a baseline can be subtracted.\\ \includegraphics[width=.75\linewidth]{MALDI_Auswertung/flexAnalysis_Process.PNG}
+				\item The parameters of the peak detection can be edited \textit{via} \textit{Method}. A script for analysis can also be created.\\ \includegraphics[width=.75\linewidth]{MALDI_Auswertung/flexAnalysis_Method.PNG}
 				\item Within \textit{Method -- Edit Processing Method} different settings for detecting signals can be edited. This can be useful if many signals are in a narrow range and cannot be recognized by the default method.\\ \includegraphics[width=8.5cm]{MALDI_Auswertung/flexAnalysis_Method_EditProcessingMethod.PNG}
-				\item The peaklist can be exported via \textit{File -- Export}\\ \includegraphics[width=.85\linewidth]{MALDI_Auswertung/flexAnalysis_Export.PNG}
+				\item The peaklist can be exported \textit{via} \textit{File -- Export}\\ \includegraphics[width=.85\linewidth]{MALDI_Auswertung/flexAnalysis_Export.PNG}
 				\item Save your edits under \textit{File -- Save}
 			\end{enumerate}
 			\item Polymer Table Editor: Create tables for your experiments with the masses for your specific monomers and end groups
 			\begin{enumerate}
-				\item The program has a list of standard monomers, endgroups and cations that can be edited\newpage
+				\item The program has a list of standard monomers, end groups and cations that can be edited\newpage
 				\item In the tab \textit{Monomer} new monomers can be added. By entering the chemical formula the mass is automatically calculated. Alternatively the mass can be entered without the chemical formula\\ \includegraphics[width=.9\linewidth]{MALDI_Auswertung/polymer_table.PNG}
-				\item For each monomer, end groups can be defined by clicking on the respective row and the tab \textit{Endgroup (abbrev.) -- Add}. The position of the end group in relation to the monomer also needs to be added\\ \includegraphics[width=.9\linewidth]{MALDI_Auswertung/polymer_table_endgroup.PNG}
+				\item For each monomer, end groups can be defined by clicking on the respective row and the tab \textit{end group (abbrev.) -- Add}. The position of the end group in relation to the monomer also needs to be added\\ \includegraphics[width=.9\linewidth]{MALDI_Auswertung/polymer_table_endgroup.PNG}
 				\item Additional cations can be added or modified in the \textit{Cation} tab if necessary 
 				\item Click \textit{Save Table...} and save it at an accessible location for later use
 			\end{enumerate}
@@ -273,7 +273,7 @@
 				\begin{enumerate}
 					\item The table at the bottom shows all the detected signals in which monomers, end groups and cations need to be assigned. The \textit{residuals} are important to assign the correct signals. By checking the boxes in the first column, the entered monomers, end groups and cations become locked and changes cannot be made
 					\item Monomers, end groups and cations can be varied either at the top or immediately above the table
-					\item By clicking \textit{Recalculate}, the \textit{residuals} are getting calculated
+					\item By clicking \textit{Recalculate}, the \textit{residuals} are calculated
 					\item By entering a \textit{repeat unit B}, a second monomer for copolymers can be added
 					\item If the residuals are similar enough, signals can be \textit{Merge}d
 					\end{enumerate}
@@ -281,30 +281,30 @@
 		\end{enumerate}
 	\end{enumerate}
 	\subsection{\glsentrytitlecase{DLS}{long}}
-	\Gls{DLS} is a method for determining the \gls{rh} of nano- and microparticles in solution. The measurements can be done on the instrument within the Chair of Physical Chemistry I and according to the instructions that can be provided by the Chair of Marcomolecular Chemistry at \gls{HHU}. Adding to said instruction, it is important to export the data separated by a tab instead if a comma.\\
+	\Gls{DLS} is a method for determining the \gls{rh} of nano- and microparticles in solution. The measurements can be done on the instrument within the Chair of Physical Chemistry I and according to the instructions that can be provided by the Institure of Macromolecular Chemistry at \gls{HHU}. Adding to said instruction, it is important to export the data separated by a tab instead of a comma.\\
 	For this work, the raw data and the size distribution have been exported. The raw data entails some of the measurement parameters, such as the \gls{eta}, \gls{T}, the number of runs and their duration. Additionally, the \gls{rh} of the species within the sample and the \gls{PDI} can be found. The size distribution data is necessary for plotting the size distribution. For this, the data of a single run, which is displayed in one row, is copied into Microsoft Excel. The second half of that row entails the intensity data points. These are cut and pasted below the radii. The edited data can then be paste transposed and plotted in OriginPro 2025 (v10.2).
 	\chapter{Results \& Discussion}
 	\section{Monomer Synthesis}
-	For this work, it was aimed to work with the \gls{LpMe}. As described in \autoref{subsection:esterification}, the majority of previous work has focused on working with the ethyl substituted monomer, optimizing the Steglich or establishing the Fischer esterification. For \gls{LpMe}, only few attempts at the Fischer esterification have been made which is why it was part of this work to further investigate the application of this mechanism.\\
+	This work addresses the \gls{LpMe}, as the majority of previous work focused on the ethyl substituted monomer including the optimization of Steglich or the establishment of Fischer esterification (\autoref{subsection:esterification}).\\
 	The work of \citeauthor{bauer_secondary_2021} chooses an approach for Fischer esterification at room temperature with the alcohol as the solvent. For a replication attempt, the following conditions have been tried: \cite{bauer_secondary_2021}
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals and duration for Fischer esterification at room temperature with methanol.]{\centering Stochiometry of used chemicals and duration for Fischer esterification at room temperature with methanol.}
+		\caption[Used chemicals and duration for Fischer esterification at room temperature with methanol.]{\centering Stoichiometry of used chemicals and duration for Fischer esterification at room temperature with methanol.}
 		\begin{tabular}{|c|cccc|}
 			\hline
 			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [mL]} \\ \hline
 			\gls{LA} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{2.00} & \multicolumn{1}{c|}{9.7} & - \\ \hline
-			methanol & \multicolumn{1}{c|}{49} & \multicolumn{1}{c|}{15.84} & \multicolumn{1}{c|}{494.4} & 20 \\ \hline
+			ethanol & \multicolumn{1}{c|}{49} & \multicolumn{1}{c|}{15.84} & \multicolumn{1}{c|}{494.4} & 20 \\ \hline
 			sulfuric acid & \multicolumn{1}{c|}{0.01} & \multicolumn{1}{c|}{0.01} & \multicolumn{1}{c|}{0.1} & \num{5.2e-3} \\ \hhline{|=|=|=|=|=|}
 			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{20 (room temperature)} \\ \hline
 			duration [h] & \multicolumn{4}{c|}{16 (over night)} \\ \hline
 		\end{tabular}\label{tab:Fischer_RT}
 	\end{table}\noindent
-	The \gls{LA} was put into solution in methanol. While continuous mixing with a magnetic stir bar in a round bottom flask, a glass stopper was lightly added on top of the flask without fixating it. Additionally, the reaction flask was covered with aluminum foil to minimize the light exposure. Once the reaction was finished, a large polymer block had formed in the flask which lead to the decision of not doing a work-up of the remaining mixture. At low temperatures, such as room temperature, the equilibrium lays on the side of the substrates due to the lightly endothermic nature of Fischer esterifications. Furthermore, the sulfuric acid enables cationic \gls{ROP} of \gls{LA}. Combined with the low temperature and the exothermic properties of polymerizations, a polymerization of the monomer was to be expected.\cite{khan_current_2021}\\
-	\citeauthor{koelbl_greener_2025} had an approach for the esterification of \gls{LA} with ethanol at higher temperatures. The application of methanol was tested with the following conditions:\cite{koelbl_greener_2025}
+	The \gls{LA} was dissolved in methanol. While continuous mixing with a magnetic stir bar in a round bottom flask, a glass stopper was lightly added on top of the flask without fixating it. Additionally, the reaction flask was covered with aluminum foil to minimize the light exposure. Once this was established, the sulfuric acid was added. Once the reaction was finished, a large polymer block had formed in the flask which lead to the decision of not doing a work-up of the remaining mixture. At low temperatures, which in this case room temperature, the equilibrium lays on the side of the substrates due to the lightly endothermic nature of Fischer esterifications. Furthermore, the sulfuric acid enables cationic \gls{ROP} of \gls{LA}. Combined with the low temperature and the exothermic properties of polymerizations, a polymerization of the monomer was to be expected.\cite{khan_current_2021}\\
+	\citeauthor{koelbl_greener_2025} described an approach for the esterification of \gls{LA} with ethanol at higher temperatures. The application of methanol was tested with the following conditions:\cite{koelbl_greener_2025}
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals and duration for Fischer esterification at \SI{80}{\degreeCelsius} with methanol.]{\centering Stochiometry of used chemicals and duration for Fischer esterification at \SI{80}{\degreeCelsius} with methanol.}
+		\caption[Used chemicals and duration for Fischer esterification at \SI{80}{\degreeCelsius} with methanol.]{\centering Stoichiometry of used chemicals and duration for Fischer esterification at \SI{80}{\degreeCelsius} with methanol.}
 		\begin{tabular}{|c|cccc|}
 			\hline
 			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [mL]} \\ \hline
@@ -316,9 +316,9 @@
 		\end{tabular}
 	\end{table}\noindent
 	Here, the \gls{LA} and methanol were mixed until a homogeneous solution had formed. An air-condensing column was added to the flask and the mixture was heated. Once reflux was obtained, the sulfuric acid was added, the flask was covered with aluminum foil over night.\\ 
-	Once the esterification was done, a spoon (approx. \SI{1}{\gram}) of sodium bicarbonate was added under reflux and stirred for \SI{45}{\minute}. The heat was then turned off and frozen with liquid nitrogen to store the mixture in the fridge. While checking on it for further work-up, it was visible that some monomer had polymerized. The work-up was still conducted, which meant filtering it through cotton wool into a round bottom flask and concentrating it in vacuo until precipitation was visible at a bath temperature of \SI{40}{\degreeCelsius}. The concentrated mixture was then diluted in approximately \SI{20}{\milli\liter} ethyl acetate, filtered through cotton wool and transferred into a separatory funnel. The organic phase was then washed with 2 x \SI{50}{\milli\liter} concentrated sodium hyrogen carbonate solution, 1 x \SI{50}{\milli\liter} de-ionized water, and 1 x \SI{50}{\milli\liter} brine. The organic phase was dried over \SI{4}{\AA} molecular sieves overnight in a round bottom flask covered in aluminum. The molecular sieves were filtered out and the mixture concentrated in vacuo at a bath temperature of \SI{40}{\degreeCelsius}. During this, the monomer polymerized into a solid block which has not been analyzed via \gls{NMR}. For further investigations of this mechanism for \gls{LpMe}, a slower cooling process should be used after finishing the reaction. Additionally, adding an inhibitor that can be filtered out over basic aluminum oxide, like \gls{MeHQ}, should help prevent premature polymerization during the storage of the monomer.\\
-	The reaction was also repeated for the \gls{LpEt} and it needs to be mentioned, that no polymerization occurred during that monomer synthesis (\autoref{fig:NMR_LpEt}), but the \gls{LpEt} also condensed in the rotary evaporator in small amounts. It is therefore necessary for further work to evaluate the benefits of using \gls{LpMe}, like experience in working with that monomer and a simpler \gls{NMR} evaluation, over using \gls{LpEt}, which uses the more green alcohol and for which the Fischer esterification works without polymerization.\\\\
-	As an alternative approach, the Steglich esterification has been implemented for the synthesis of \gls{LpMe}. For this, the synthesis procedures by \citeauthor{hylla_raft-derived_2025} have been used. Other sources have used the water soluble \gls{EDC} (\autoref{fig:EDC}) as a coupling agent instead of \gls{DCC} (\autoref{fig:DCC}). It was aimed to exchange the coupling agent with the idea of omitting the column chromatography step in this work. \cite{hylla_raft-derived_2025,koelbl_greener_2025}
+	Once the esterification was done, a spoon (approx. \SI{1}{\gram}) of sodium bicarbonate was added under reflux and stirred for \SI{45}{\minute}. The heat was then turned off and frozen with liquid nitrogen to store the mixture in the fridge. While checking on it for further work-up, it was visible that some monomer had polymerized. The work-up was still conducted, which involved filtering it through cotton wool into a round bottom flask and concentrating it \textit{in vacuo} until precipitation was visible at a bath temperature of \SI{40}{\degreeCelsius}. The concentrated mixture was then diluted in approximately \SI{20}{\milli\liter} ethyl acetate, filtered through cotton wool and transferred into a separatory funnel. The organic phase was then washed with 2 x \SI{50}{\milli\liter} concentrated sodium hydrogen carbonate solution, 1 x \SI{50}{\milli\liter} de-ionized water, and 1 x \SI{50}{\milli\liter} brine. The organic phase was dried over \SI{4}{\AA} molecular sieves overnight in a round bottom flask covered in aluminum foil. The molecular sieves were filtered out and the mixture concentrated \textit{in vacuo} at a bath temperature of \SI{40}{\degreeCelsius}. During this, the monomer polymerized into a solid block which has not been analyzed \textit{via} \gls{NMR}. For further investigations of this mechanism for \gls{LpMe}, a slower cooling process should be used after finishing the reaction. Additionally, adding an inhibitor that can be filtered out over basic aluminum oxide, like \gls{MeHQ}, should help prevent premature polymerization during the storage of the monomer.\\
+	The reaction was also repeated for the \gls{LpEt} and it needs to be mentioned, that no polymerization occurred during that monomer synthesis (\autoref{fig:NMR_LpEt}), but the \gls{LpEt} also condensed in the rotary evaporator in small amounts. It is therefore necessary for further work to evaluate the benefits of using \gls{LpMe}, like experience in working with that monomer and a simpler \gls{NMR} evaluation, over using \gls{LpEt}, which uses the greener alcohol and for which the Fischer esterification works without polymerization.\\\\
+	As an alternative approach, the Steglich esterification has been implemented for the synthesis of \gls{LpMe}. For this, the procedure reported by \citeauthor{hylla_raft-derived_2025} was used. Other sources have used the water soluble \gls{EDC} (\autoref{fig:EDC}) as a coupling agent instead of \gls{DCC} (\autoref{fig:DCC}). It was aimed to exchange the coupling agent with the idea of omitting the column chromatography step in this work. \cite{hylla_raft-derived_2025,koelbl_greener_2025}
 	\begin{figure}[H]
 		\begin{subfigure}{0.5\textwidth}
 			\centering
@@ -336,10 +336,10 @@
 		\caption{Structures of the commonly used coupling agents for Steglich esterification.}
 		\label{fig:Monomer_coupling_agents}
 	\end{figure}\noindent
-	The following chemicals have been used for the Steglich Esterification with \gls{EDC}. The synthesis procedure is adapted by \citeauthor{hylla_raft-derived_2025} and \citeauthor{koelbl_greener_2025}\cite{hylla_raft-derived_2025,koelbl_greener_2025}:
+	The following chemicals were used for the Steglich Esterification with \gls{EDC}. The synthesis procedure is adapted by \citeauthor{hylla_raft-derived_2025} and \citeauthor{koelbl_greener_2025}\cite{hylla_raft-derived_2025,koelbl_greener_2025}:
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals and duration for Steglich esterification at room temperature with methanol.]{\centering Stochiometry of used chemicals and duration for Steglich esterification at room temperature with methanol.}
+		\caption[Used chemicals and duration for Steglich esterification at room temperature with methanol.]{\centering Stoichiometry of used chemicals and duration for Steglich esterification at room temperature with methanol.}
 		\begin{tabular}{|c|cccc|}
 			\hline
 			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [mL]} \\ \hline
@@ -352,11 +352,11 @@
 			duration [h] & \multicolumn{4}{c|}{16 (over night)} \\ \hline
 		\end{tabular}
 	\end{table}\noindent
-	\gls{LA} is dissolved in anhydrous \gls{DCM} and chilled using an ice bath. Then \gls{EDC} and \gls{DMAP} are added. Methanol is then slowly added dropwise and the solution is left to warm to room temperature and stirred for \SI{16}{\hour}. To ensure completion of the reaction, the conversion is monitored using \gls{TLC} with a mixture of hexane and ethyl acetate in a volume ratio of 20:1 as the eluent ($\mathrm{R_F}=0.3$). The suspension was diluted with ethyl acetate and washed with 3 x \SI{50}{\milli\liter} \SI{1}{\mole\per\liter} HCl aqueous solution,\linebreak 3 x \SI{50}{\milli\liter} de-ionized water, 3 x \SI{50}{\milli\liter} saturated sodium hydrogen carbonate solution and 3 x \SI{50}{\milli\liter} brine. The organic phase was dried over \SI{4}{\AA} molecular sieves overnight in a round bottom flask covered in aluminum. The molecular sieves were filtered out and the mixture concentrated in vacuo at a bath temperature of \SI{40}{\degreeCelsius}. The purity was checked via \gls{NMR}, and with no signals of \gls{EDC} visible, a few milligrams of \gls{MeHQ} were added to the product and stored in the fridge covered with aluminum foil. For using the \gls{LpMe}, it was diluted in ethyl actetate, filtered over basic aluminum oxide. The solution was then concentrated in vacuo at a bath temperature of \SI{40}{\degreeCelsius}, degassed with argon and stored with aluminum foil in the fridge.\\
-	The \gls{NMR} spectrum of the shaken-out and concentrated monomer can be found in the appendix (\autoref{fig:NMR_LpMe}). It has been successfully established to omit the column chromatography step by using the water soluble \gls{EDC} which is extracted in the separatory funnel. This synthesis procedure provides a reliable and less time and resource consuming way of synthesizing \gls{LpMe} via the Steglich esterification which should be used unless the Fischer esterification can be used for the methyl substituted monomer.
+	\gls{LA} was dissolved in anhydrous \gls{DCM} and chilled using an ice bath. Then \gls{EDC} and \gls{DMAP} were added. Methanol is then slowly added dropwise and the solution is left to warm to room temperature and stirred for \SI{16}{\hour}. To ensure completion of the reaction, the conversion is monitored using \gls{TLC} with a mixture of hexane and ethyl acetate in a volume ratio of 20:1 as the eluent ($\mathrm{\textit{R}_F}=0.3$). The suspension was diluted with ethyl acetate and washed with 3 x \SI{50}{\milli\liter} \SI{1}{\mole\per\liter} HCl aqueous solution,\linebreak 3 x \SI{50}{\milli\liter} de-ionized water, 3 x \SI{50}{\milli\liter} saturated sodium hydrogen carbonate solution and 3 x \SI{50}{\milli\liter} brine. The organic phase was dried over \SI{4}{\AA} molecular sieves overnight in a round bottom flask covered in aluminum. The molecular sieves were filtered out and the mixture concentrated \textit{in vacuo} at a bath temperature of \SI{40}{\degreeCelsius}. As no signals of \gls{EDC} were visible in the \gls{NMR} spectrum, a few milligrams of \gls{MeHQ} were added to the product and stored in the fridge covered with aluminum foil. For using the \gls{LpMe}, it was diluted in ethyl acetate, filtered over basic aluminum oxide. The solution was then concentrated \textit{in vacuo} at a bath temperature of \SI{40}{\degreeCelsius}, degassed with argon and stored with aluminum foil in the fridge.\\
+	The \gls{NMR} spectrum of the extracted and concentrated monomer can be found in the appendix (\autoref{fig:NMR_LpMe}). It has been successfully established to omit the column chromatography step by using the water soluble \gls{EDC} which is extracted in the separatory funnel. This synthesis procedure provides a reliable and less time and resource consuming way of synthesizing \gls{LpMe} \textit{via} the Steglich esterification which should be used unless the Fischer esterification can be used for the methyl substituted monomer.
 	\section{Thermal \glsentrytitlecase{RAFT}{long}-Polymerization of \glsentrytitlecase{LpMe}{long}}
-	\subsection{Variation of Conditions for \glsentrytitlecase{MMPDT}{long}}\label{subsection:MMPDT}
-	For the \gls{RAFT} polymerization of \gls{LpMe}, only a small variety of \gls{RAFT} agents have been tested, some of which can be found in the work by K. \citeauthor{lee_controlled_2025} or D. \citeauthor{lee_light-mediated_2026} and in both cases initiated via photo-\gls{RAFT}. This work focuses on the homopolymerization of \gls{LpMe} via thermal initiation at low temperatures. For this, a variety of \gls{RAFT} agents were to be tested in different conditions to obtain high conversions and in short times. Especially the work by K. \citeauthor{lee_controlled_2025} is particularly valuable for this work, as it contains the homopolymerization of \gls{LpEt}. Both works show higher conversions and shorter reaction times for trithiocarbonates over benzodithioates. For testing the right reaction conditions, a new trithiocarbonate, \gls{MMPDT} (\autoref{fig:MMPDT}), was chosen. The tested conditions were combinations of reaction temperatures at room temperature and \SI{40}{\degreeCelsius}, as well as bulk and solution polymerizations. The reaction parameters can be found in \autoref{tab:var_condition_RT} and \autoref{tab:var_condition_40}.\cite{lee_controlled_2025,lee_light-mediated_2026}
+	\subsection{Variation of Conditions for the \glsentrytitlecase{RAFT}{long} Agent \glsentrytitlecase{MMPDT}{long}}\label{subsection:MMPDT}
+	For the \gls{RAFT} polymerization of \gls{LpMe}, only a small variety of \gls{RAFT} agents have been tested, some of which can be found in the work by K. \citeauthor{lee_controlled_2025} or D. \citeauthor{lee_light-mediated_2026} and in both cases initiated \textit{via} photo-\gls{RAFT}. This work focuses on the homopolymerization of \gls{LpMe} \textit{via} thermal initiation at low temperatures. For this, a variety of \gls{RAFT} agents were to be tested in different conditions to obtain high conversions and in short times. Especially the work by K. \citeauthor{lee_controlled_2025} is particularly valuable for this work, as it contains the homopolymerization of \gls{LpEt}. Both works show higher conversions and shorter reaction times for trithiocarbonates over benzodithioates. For testing the right reaction conditions, a new trithiocarbonate, \gls{MMPDT} (\autoref{fig:MMPDT}), was chosen. The tested conditions were combinations of reaction temperatures at room temperature and \SI{40}{\degreeCelsius}, as well as bulk and solution polymerizations. The reaction parameters can be found in \autoref{tab:var_condition_RT} and \autoref{tab:var_condition_40}.\cite{lee_controlled_2025,lee_light-mediated_2026}
 	\begin{figure}[H]
 		\begin{subfigure}{0.33\textwidth}
 			\centering
@@ -381,7 +381,7 @@
 	\end{figure}\noindent
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at room temperature with \glsxtrshort{MMPDT}.]{\centering Stochiometry of used chemicals for \glsxtrfull{RAFT} polymerization at room temperature with \glsxtrfull{MMPDT}.}
+		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at room temperature with \glsxtrshort{MMPDT}.]{\centering Stoichiometry of used chemicals for \glsxtrfull{RAFT} polymerization at room temperature with \glsxtrfull{MMPDT}.}
 		\label{tab:var_condition_RT}
 		\begin{tabular}{|c|ccccc|}
 			\hline
@@ -399,7 +399,7 @@
 	\end{table}
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at \SI{40}{\degreeCelsius} with \glsxtrshort{MMPDT}.]{\centering Stochiometry of used chemicals for \glsxtrfull{RAFT} polymerization at \SI{40}{\degreeCelsius} with \glsxtrfull{MMPDT}.}
+		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at \SI{40}{\degreeCelsius} with \glsxtrshort{MMPDT}.]{\centering Stoichiometry of used chemicals for \glsxtrfull{RAFT} polymerization at \SI{40}{\degreeCelsius} with \glsxtrfull{MMPDT}.}
 		\label{tab:var_condition_40}
 		\begin{tabular}{|c|ccccc|}
 			\hline
@@ -425,31 +425,31 @@
 		\begin{subfigure}{0.33\textwidth}
 			\centering
 			\includegraphics[width=.95\linewidth]{Graphs/MALDI_endgroup_V70.png} 
-			\caption{\centering Initiator endgroup fragment of \gls{V70}.}
+			\caption{\centering Initiator end group fragment of \gls{V70}.}
 			\label{fig:endgroup_V70}
 		\end{subfigure}
 		\begin{subfigure}{0.33\textwidth}
 			\centering
 			\includegraphics[width=.9\linewidth]{Graphs/MALDI_endgroup_DT.png}
-			\caption{\centering \glsxtrshort{RAFT} endgroup fragment of the Z-group, referred to as DT.}
+			\caption{\centering \glsxtrshort{RAFT} end group fragment of the Z-group, referred to as DT.}
 			\label{fig:endgroup_DT}
 		\end{subfigure}
 		\begin{subfigure}{0.33\textwidth}
 			\centering
 			\includegraphics[width=.6\linewidth]{Graphs/MALDI_endgroup_DMME.png}
-			\caption{\centering\glsxtrshort{RAFT} endgroup fragment of the R-group, referred to as DMME.}
+			\caption{\centering\glsxtrshort{RAFT} end group fragment of the R-group, referred to as DMME.}
 			\label{fig:endgroup_DMME}
 		\end{subfigure}
-		\caption[Structures of the used \glsxtrshort{MALDI} endgroups.]{\centering Structures of the used \glsxtrshort{MALDI} endgroups with \glsxtrshort{V70} as an initiator and \glsxtrshort{MMPDT} as the \glsxtrshort{RAFT} agent.}
+		\caption[Structures of the used \glsxtrshort{MALDI} end groups.]{\centering Structures of the used \glsxtrshort{MALDI} end groups with \glsxtrshort{V70} as an initiator and \glsxtrshort{MMPDT} as the \glsxtrshort{RAFT} agent.}
 		\label{fig:MALDI_endhroups}
 	\end{figure}\noindent
-	\gls{MALDI} measurements show the most remaining Z-groups for the bulk polymerization at \SI{40}{\degreeCelsius}. In the remaining experiments, the Z-group can be found in one species as well, but \gls{FRP} can also be observed via self-initiation.\\
+	\gls{MALDI} measurements show the most remaining Z-groups for the bulk polymerization at \SI{40}{\degreeCelsius}. In the remaining experiments, the Z-group can be found in one species as well, but \gls{FRP} can also be observed \textit{via} self-initiation.\\
 	It needs to be mentioned that the \gls{SEC} and \gls{MALDI} measurements were performed on samples that were terminated after a reaction over night which is not conductive for receiving results on \gls{RAFT} active polymers. For this, the experiment would need to be repeated and terminated after a shorter reaction time. It is yet conductive enough to give an idea on how to choose the conditions: the \gls{NMR} show that higher reaction temperatures should be chosen to obtain higher conversion rates. Between solution and bulk polymerization, both seem to be similar in quality of results, which is why the concentration should be chosen depending on the required experiment.
 	\subsection{Variation of \glsentrytitlecase{RAFT}{long} agents}
-	The next step of this work was to test a variety of \gls{RAFT} agents for the homopolymerization of \gls{LpMe}. For this, \gls{MMPDT} was chosen again to test reproducability, \gls{CPBT} (\autoref{fig:CPBT}) to compare the results of thermal initiation over the photo-initiation demonstrated by K. \citeauthor{lee_controlled_2025}, and \gls{CPDT} (\autoref{fig:CPDT}) as a new \gls{RAFT} agent. The stochiometry and the procedure were similar to the one from \autoref{subsection:MMPDT}, with the exception of stopping the reaction after \SI{180}{\minute} by precipitation in n-hexane.\cite{lee_controlled_2025}
+	The next step of this work was to test a variety of \gls{RAFT} agents for the homopolymerization of \gls{LpMe}. For this, \gls{MMPDT} was chosen again to test reproducability, \gls{CPBT} (\autoref{fig:CPBT}) to compare the results of thermal initiation over the photo initiation demonstrated by K. \citeauthor{lee_controlled_2025}, and \gls{CPDT} (\autoref{fig:CPDT}) as a new \gls{RAFT} agent. The Stoichiometry and the procedure were similar to the one from \autoref{subsection:MMPDT}, with the exception of stopping the reaction after \SI{180}{\minute} by precipitation in n-hexane.\cite{lee_controlled_2025}
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.]{\centering Stochiometry of used chemicals for \glsxtrfull{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.}
+		\caption[Used chemicals for \glsxtrshort{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.]{\centering Stoichiometry of used chemicals for \glsxtrfull{RAFT} polymerization at \SI{40}{\degreeCelsius} with different \glsxtrshort{RAFT} agents.}
 		\label{tab:RAFT_var}
 		\begin{tabular}{|c|cccc|}
 			\hline
@@ -466,13 +466,13 @@
 			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{40} \\ \hline
 		\end{tabular}
 	\end{table}\noindent
-	The conversions and the respective linearized plots can be found in \autoref{fig:RAFT_var_conversion} and \autoref{tab:RAFT_var_conversion}. It is interesting to see for the polymerization with \gls{MMPDT} that the conversions have a large difference between the first and second reaction. This might be caused by insufficient homogeneity during the bulk polymerization. For the polymerization with \gls{CPBT} in comparison with the literature results, this \gls{RAFT} agent shows comapartively low conversions over other \gls{CTA}s. Even though the work by K. \citeauthor{lee_controlled_2025} displays a conversion of \SI{27}{\percent} after a reaction time of \SI{24}{\hour}, there are likely significantly less active endgroups within that experiment. The results of the polymerization with \gls{CPDT} display the effects of the variation of the Z- and R-group between the other two used \gls{RAFT} agents nicely. Interestingly, with all \gls{RAFT} agents the conversion is significantly lower after \SI{180}{\minute} over the measurements of \SI{120}{\minute}. Inomogeneity is an unlikely cause for all three experiments, especially as the resulting conversions are relatively similar. Further investigation would be needed to try and repeat and explain these results. With the results from these, as well as the experiments from \autoref{subsection:MMPDT}, further \gls{RAFT} polymerizations should use \gls{MMPDT} as a \gls{CTA}.
+	The conversions and the respective linearized plots can be found in \autoref{fig:RAFT_var_conversion} and \autoref{tab:RAFT_var_conversion}. It is interesting to see for the polymerization with \gls{MMPDT} that the conversions have a large difference between the first and second reaction. This might be caused by insufficient homogeneity during the bulk polymerization. For the polymerization with \gls{CPBT} in comparison with the literature results, this \gls{RAFT} agent shows comapartively low conversions over other \gls{CTA}s. Even though the work by K. \citeauthor{lee_controlled_2025} displays a conversion of \SI{27}{\percent} after a reaction time of \SI{24}{\hour}, there are likely significantly less active end groups within that experiment. The results of the polymerization with \gls{CPDT} display the effects of the variation of the Z- and R-group between the other two used \gls{RAFT} agents nicely. Interestingly, with all \gls{RAFT} agents the conversion is significantly lower after \SI{180}{\minute} over the measurements of \SI{120}{\minute}. Inomogeneity is an unlikely cause for all three experiments, especially as the resulting conversions are relatively similar. Further investigation would be needed to try and repeat and explain these results. With the results from these, as well as the experiments from \autoref{subsection:MMPDT}, further \gls{RAFT} polymerizations should use \gls{MMPDT} as a \gls{CTA}.
 	\section{\glsentrytitlecase{CE}{long} \& \glsentrytitlecase{PISA}{long} with \glsentrytitlecase{LpMe}{long} and \glsentrytitlecase{DMAA}{long}}
 	\subsection{Polymerization of \glsentrytitlecase{DMAA}{long}}
-	For the polymerization of \gls{DMAA} via \gls{RAFT} polymerization for a hydrophilic first block, the kinetics of the reaction needed to be determined, so that conversions could be targeted.
+	For the polymerization of \gls{DMAA} \textit{via} \gls{RAFT} polymerization for a hydrophilic first block, the kinetics of the reaction needed to be determined, so that conversions could be targeted.
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{short}.]{\centering Stochiometry of used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{long}.}
+		\caption[Used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{short}.]{\centering Stoichiometry of used chemicals for solution polymerization at \SI{70}{\degreeCelsius} of \glsentrytitlecase{DMAA}{long}.}
 		\label{tab:pDMAA}
 		\begin{tabular}{|c|cccc|}
 			\hline
@@ -486,12 +486,12 @@
 	\end{table}\newpage\noindent
 	All chemicals have been mixed and degassed for \SI{20}{\minute}. The solution was then put onto a hot plate at \SI{70}{\degreeCelsius} and stirred. During the reaction time, samples were taken for the \gls{NMR} analysis every \SI{10}{\minute} during the first half hour, and afterwards every \SI{30}{\minute}. The NMR was measured in \gls{CDCl3} with 10~wt\% \gls{MeHQ}. With these measurements, the conversion could be determined and is displayed in \autoref{fig:pDMAA_kinetics}. According to this, for a targeted conversion of \SI{70}{\percent} a reaction time of \SI{50}{\minute} is necessary. \\
 	p(\gls{DMAA}) was synthesized twice - once according to the amounts in \autoref{tab:pDMAA}, from which the \gls{SEC} is displayed in \autoref{fig:SEC_pDMAA1808}. The second synthesis was performed with double the amounts and the \gls{SEC} is displayed in \autoref{fig:SEC_pDMAA0309}. As visible in \autoref{tab:pDMAA_Kennzahlen}, the \gls{dispersity} becomes higher in the doubled synthesis and the molar weight decreases. This indicates lower conversion rates with higher scaled reaction volumes which is to be expected.
-	\subsection{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+	\subsection{\glsentrytitlecase{PISA}{long} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}\label{subsection:PISA}
 	With the hydrophilic block synthesized, \gls{PISA} was attempted as a first experiment. Experiments showed a saturated solution of \gls{LpMe} in a water/ethanol ratio of 40/60 which was then selected as a solvent for the \gls{PISA} experiment. As previous initiators aren't soluble in water, \gls{VA-044} was selected, as it is hydrophilic and has a 10-hour half-life decomposition temperature of \SI{44}{\degreeCelsius} in water. That parameter is similar in value to the previously tested \gls{V70} (\SI{30}{\degreeCelsius}) so that similar trends to those from \autoref{subsection:MMPDT} can be derived -- such as the polymerization behaviour at different temperatures. The solids content was adapted from the work of \citeauthor{yang_radical_2026}.\cite{yang_radical_2026}
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for \glsentrytitlecase{PISA}{short} of p(\glsentrytitlecase{DMAA}{short}) and \glsentrytitlecase{LpMe}{short}.]{\centering Stochiometry of used chemicals for \glsentrytitlecase{PISA}{long} at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{DMAA}{long}) and \glsentrytitlecase{LpMe}{long}.}
-		\label{tab:PISA_stochiometry}
+		\caption[Used chemicals for \glsentrytitlecase{PISA}{short} of p(\glsentrytitlecase{DMAA}{short}) and \glsentrytitlecase{LpMe}{short}.]{\centering Stoichiometry of used chemicals for \glsentrytitlecase{PISA}{long} at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{DMAA}{long}) and \glsentrytitlecase{LpMe}{long}.}
+		\label{tab:PISA_Stoichiometry}
 		\begin{tabular}{|c|cccc|}
 			\hline
 			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V [mL]} \\ \hline
@@ -505,11 +505,11 @@
 		\end{tabular}
 	\end{table}\noindent
 	All chemicals have been mixed and degassed for \SI{10}{\minute}. The solution was then placed on a hot plate at \SI{40}{\degreeCelsius}. After a few minutes, a white solid suspended in the sample. During the reaction time, samples were taken for \gls{DLS} analysis at \qtylist{38;90;1093}{\minute}. The \gls{DLS} was measured by adding two drops of the reaction mixture to \SI{3}{\milli\liter} of water. Half of the suspension was freeze dried and \gls{SEC} and \gls{DOSY} were measured. Part of the remaining suspension was used for a degradation experiment with \gls{TCEP}.\\
-	The \gls{DLS} spectra are displayed in \autoref{fig:DLS_PISA}. With increasing reaction time, the \gls{PDI} got lower and the signals therefore more uniform. This lead to believe that nanoparticles have formed and the \gls{PISA} was successful. The \gls{DOSY} (\autoref{fig:DOSY_PISA}) and \gls{SEC} (\autoref{fig:SEC_PISA}) measurements show that, instead of the \gls{CE} to a block copolymer, a second polymer species (p(\gls{LpMe})) has formed via \gls{FRP}. It was then decided to continue working on the \gls{CE} in solution instead of \gls{PISA}.\\
-	To test the degradability of p(\gls{LpMe}), \gls{TCEP} was added to part of the suspension and was mixed at room temperature. The reaction course was monitored via \gls{DLS}.
+	The \gls{DLS} spectra are displayed in \autoref{fig:DLS_PISA}. With increasing reaction time, the \gls{PDI} got lower and the signals therefore more uniform. This lead to believe that nanoparticles have formed and the \gls{PISA} was successful. The \gls{DOSY} (\autoref{fig:DOSY_PISA}) and \gls{SEC} (\autoref{fig:SEC_PISA}) measurements show that, instead of the \gls{CE} to a block copolymer, a second polymer species (p(\gls{LpMe})) has formed \textit{via} \gls{FRP}. It was then decided to continue working on the \gls{CE} in solution instead of \gls{PISA}.\\
+	To test the degradability of p(\gls{LpMe}), \gls{TCEP} was added to part of the suspension and was mixed at room temperature. The reaction course was monitored \textit{via} \gls{DLS}.
 	\begin{table}[H]
 		\centering
-		\caption[Used chemical for the degradation of the nanoparticles the \glsentrytitlecase{PISA}{short} with \glsentrytitlecase{TCEP}{short}.]{\centering Stochiometry of used chemical for the degradation of the nanoparticles from the \glsentrytitlecase{PISA}{long} with \glsentrytitlecase{TCEP}{long}.}
+		\caption[Used chemical for the degradation of the nanoparticles the \glsentrytitlecase{PISA}{short} with \glsentrytitlecase{TCEP}{short}.]{\centering Stoichiometry of used chemical for the degradation of the nanoparticles from the \glsentrytitlecase{PISA}{long} with \glsentrytitlecase{TCEP}{long}.}
 		\begin{tabular}{|c|c|c|}
 			\hline
 			\textbf{chemical} & \textbf{m [mg]} & \textbf{V [µL]} \\ \hline
@@ -520,11 +520,11 @@
 		\end{tabular}
 	\end{table}\noindent
 	The results from \autoref{fig:DLS_PISA_deg1} and \autoref{fig:DLS_PISA_deg20} show that degradation of the nanoparticles is visible in some measurements after \SI{1}{\hour}. After \SI{20}{\hour}, smaller particles are visible throughout all measurements.  As the reaction was performed at room temperature, the degradation is happening slowly. At higher temperatures or longer reaction times, the particles should degrade to a more uniform size, resembling the measurements from the first block (\autoref{fig:DLS_pDMAA}). The trend shows that degradation has happened and that \gls{TCEP} can be used for the degradation of p(\gls{LpMe}).
-	\subsection{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	\subsection{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
 	As the \gls{PISA} didn't show any \gls{CE}, it was then decided to repeat the experiment in solution. For this, the solvents were swapped for anisole and \gls{V70} was used as an initiator. Additionally, the initiator was prepared in a stock solution to gain better control on its concentration.
 	\begin{table}[H]
 		\centering
-		\caption[Used chemicals for \glsentrytitlecase{CE}{short} of p(\glsentrytitlecase{DMAA}{short}) with \glsentrytitlecase{LpMe}{short}.]{\centering Stochiometry of used chemicals for \glsentrytitlecase{CE}{long} at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}.}
+		\caption[Used chemicals for \glsentrytitlecase{CE}{short} of p(\glsentrytitlecase{DMAA}{short}) (18.08.2026) with \glsentrytitlecase{LpMe}{short}.]{\centering Stoichiometry of used chemicals for \glsentrytitlecase{CE}{long} (CE002) at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{DMAA}{long}) (18.08.2026) with \glsentrytitlecase{LpMe}{long}.}
 		\label{fig:CE2}
 		\begin{tabular}{|c|cccc|}
 			\hline
@@ -538,14 +538,69 @@
 			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{40} \\ \hline
 		\end{tabular}
 	\end{table}\noindent
-	The p(\gls{DMAA})-m\gls{CTA} was solved in anisole, as well as the \gls{V70} in a different ratio to create the stock solution. That stock solution was then added to the other mixture and it was degassed for \SI{20}{\minute}. Afterwards, the already degassed \gls{LpMe} was added, mixed and stirred at \SI{40}{\degreeCelsius}.
-	\subsection{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
-
+	The p(\gls{DMAA})-macro\gls{CTA} (p(\gls{DMAA})-m\gls{CTA}) (18.08.2026) was solved in anisole, as well as the \gls{V70} in a different ratio to create the stock solution. That stock solution was then added to the other mixture and it was degassed for \SI{20}{\minute}. Afterwards, the already degassed \gls{LpMe} was added, mixed and stirred at \SI{40}{\degreeCelsius}. For the calculation of conversion, \gls{TMS} can be added as an internal standard and an \gls{NMR} needs to be measured before starting the reaction time. The \gls{TMS} needs to be added in cases where the forming polymer signal is getting overlapped by other components which is the case with the p(\gls{DMAA})-m\gls{CTA} and \gls{LpMe}. The signal height of the \gls{TMS} should be approximately the same as the reference signal from the mono- or polymer. For this, 5~equivalents of \gls{TMS} were added to the mixture, but no analysis was performed due to the results on further investigations. The polymerized mixture was precipitated in n-hexane three times and dried \textit{in vacuo}.\\
+	The clean product was investigated \textit{via} \gls{SEC} (\autoref{fig:SEC_CE002}) and it shows no increase in molar weight over the first block (\autoref{fig:SEC_pDMAA1808}). Compared to the results from \autoref{subsection:PISA}, the polymerization of \gls{LpMe} was supported by the precipitation of the polymer in the water/ethanol mixture. In anisole, the concentration of \gls{LpMe} was most likely too low to start polymerization. As no \gls{CE} occurred in the \gls{PISA} experiment, the initiator concentration was ought to be lowered to promote \gls{CE} over \gls{FRP}.\\
+	With these insights, two new experiments were conducted -- one with a lower \gls{V70} concentration (CE001), and the other with a lower \gls{V70} and a higher \gls{LpMe} concentration (CE003). For these experiments, the p(\gls{DMAA}) synthesized on 03.09.2026 was used. The remaining procedure was identical to the one mentioned above.
+	\begin{table}[H]
+		\centering
+		\caption[Used chemicals for \glsentrytitlecase{CE}{short} of p(\glsentrytitlecase{DMAA}{short}) (09.03.2026) with \glsentrytitlecase{LpMe}{short} (CE001 \& CE003).]{\centering Stoichiometry of used chemicals for \glsentrytitlecase{CE}{long} at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{DMAA}{long}) (09.03.2026) with \glsentrytitlecase{LpMe}{long} with lower initiator concentration (CE001), as well as lower initiator and higher \glsentrytitlecase{LpMe}{long} concentration (CE003).}
+		\label{tab:CE001+003}
+		\begin{tabular}{|cc|cccc|}
+			\hline
+			\multicolumn{1}{|c|}{} & \textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V[mL]} \\ \hline
+			\multicolumn{1}{|c|}{\multirow{2}{*}{\begin{tabular}[c]{@{}c@{}}\gls{V70}\\ stock solution\end{tabular}}} & \gls{V70} & \multicolumn{1}{c|}{-} & \multicolumn{1}{c|}{\num{5.1e-3}} & \multicolumn{1}{c|}{0.0165} & - \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & anisole & \multicolumn{1}{c|}{-} & \multicolumn{1}{c|}{0.990} & \multicolumn{1}{c|}{9.15} & 1.00 \\ \hhline{|=|=|=|=|=|=|}
+			\multicolumn{1}{|c|}{\multirow{4}{*}{CE001}} & p(\gls{DMAA})-m\gls{CTA} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.0315} & \multicolumn{1}{c|}{\num{9.8e-3}} & - \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & \gls{LpMe} & \multicolumn{1}{c|}{105} & \multicolumn{1}{c|}{0.2262} & \multicolumn{1}{c|}{1.0265} & 0.200 \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & \gls{V70} stock solution & \multicolumn{1}{c|}{0.1} & \multicolumn{1}{c|}{\num{0.3e-3}} & \multicolumn{1}{c|}{\num{1.0e-3}} & 0.0604 \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & anisole & \multicolumn{1}{c|}{2337} & \multicolumn{1}{c|}{2.48} & \multicolumn{1}{c|}{22.89} & 2.50 \\ \hhline{|=|=|=|=|=|=|}
+			\multicolumn{1}{|c|}{\multirow{4}{*}{CE003}} & p(\gls{DMAA})-m\gls{CTA} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.2144} & \multicolumn{1}{c|}{0.0667} & - \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & \gls{LpMe} & \multicolumn{1}{c|}{100} & \multicolumn{1}{c|}{1.47} & \multicolumn{1}{c|}{6.673} & 1.30 \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & \gls{V70} stock solution & \multicolumn{1}{c|}{0.1} & \multicolumn{1}{c|}{\num{2.0e-3}} & \multicolumn{1}{c|}{\num{6.5e-3}} & 0.393 \\ \cline{2-6} 
+			\multicolumn{1}{|c|}{} & anisole & \multicolumn{1}{c|}{129} & \multicolumn{1}{c|}{0.931} & \multicolumn{1}{c|}{8.606} & 0.940 \\ \hhline{|=|=|=|=|=|=|}
+			\multicolumn{2}{|c|}{temperature [$^\circ\mathrm{C}$]} & \multicolumn{4}{c|}{40} \\ \hline
+		\end{tabular}
+	\end{table}\noindent
+	The \gls{SEC} analysis on the experiment CE001 (\autoref{fig:SEC_CE001}) shows no increase in the molar weight which supports the thesis on the \gls{LpMe} concentration being too low. The \gls{DOSY} spectrum (\autoref{fig:DOSY_CE001}) also shows no significant amounts of p(\gls{LpMe}) or a \gls{CE}. For the experiment CE003 on the other hand, the \gls{SEC} (\autoref{fig:SEC_CE003}) shows the formation of a second species. \autoref{fig:DOSY_CE003}, the \gls{DOSY} measurement, shows no formation of a block copolymer and instead indicates polymerization \textit{via} \gls{FRP}.\\
+	The \gls{CE} of p(\gls{DMAA}) has not been successful in any of the experiments with \gls{LpMe}. Further investigations could focus on attempts to achieve \gls{CE} of the p(\gls{DMAA}) with established monomers from the literature to test the end-group activity of the m\gls{CTA} as the \gls{MALDI} analysis from \autoref{subsection:MMPDT} does not give a quantitative insight.
+	\subsection{Reverse \glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	Lastly, the topic of reverse \gls{CE} (r\gls{CE}) was ought to be tested to achieve a block copolymer with the hydrophilic p(\gls{DMAA}) and the hydrophobic p(\gls{LpMe}).
+	\begin{table}[H]
+		\centering
+		\caption[Used chemicals for solution polymerization at \SI{40}{\degreeCelsius} of \glsentrytitlecase{LpMe}{short}.]{\centering Stoichiometry of used chemicals for solution polymerization at \SI{40}{\degreeCelsius} of \glsentrytitlecase{LpMe}{long}.}
+		\label{tab:pLpMe}
+		\begin{tabular}{|c|cccc|}
+			\hline
+			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V[mL]} \\ \hline
+			\gls{MMPDT} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.02278} & \multicolumn{1}{c|}{0.0602} & 0.0226 \\ \hline
+			\gls{LpMe} & \multicolumn{1}{c|}{128} & \multicolumn{1}{c|}{1.697} & \multicolumn{1}{c|}{7.699} & 1.50 \\ \hline
+			\gls{V70} & \multicolumn{1}{c|}{0.1} & \multicolumn{1}{c|}{\num{2.1e-3}} & \multicolumn{1}{c|}{\num{6.8e-3}} & - \\ \hline
+			anisole & \multicolumn{1}{c|}{229} & \multicolumn{1}{c|}{1.493} & \multicolumn{1}{c|}{13.802} & 1.50 \\ \hhline{|=|=|=|=|=|}
+			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{40} \\ \hline
+		\end{tabular}
+	\end{table}\noindent
+	For the p(\gls{LpMe}) block, all chemicals from \autoref{tab:pLpMe} have been mixed together. Air has been removed by bubbling \ch{N2} for \SI{10}{\minute} through the solution. The vial was then placed on a stirring plate at \SI{40}{\degreeCelsius} for \SI{2}{\hour}. The polymerized mixture was precipitated in n-hexane three times and dried \textit{in vacuo}. The polymer was then used to conduct the r\gls{CE} experiment.
+	\begin{table}[H]
+		\centering
+		\caption[Used chemicals for r\glsentrytitlecase{CE}{short} of p(\glsentrytitlecase{LpMe}{short}) with \glsentrytitlecase{DMAA}{short}.]{\centering Stoichiometry of used chemicals for reverse \glsentrytitlecase{CE}{long} at \SI{40}{\degreeCelsius} of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}.}
+		\begin{tabular}{|c|cccc|}
+			\hline
+			\textbf{chemical} & \multicolumn{1}{c|}{\textbf{equiv.}} & \multicolumn{1}{c|}{\textbf{m [g]}} & \multicolumn{1}{c|}{\textbf{n [mmol]}} & \textbf{V[mL]} \\ \hline
+			\gls{V70} & \multicolumn{1}{c|}{-} & \multicolumn{1}{c|}{\num{2.5e-3}} & \multicolumn{1}{c|}{\num{8.1e-3}} & - \\ \hline
+			anisole & \multicolumn{1}{c|}{-} & \multicolumn{1}{c|}{0.498} & \multicolumn{1}{c|}{4.600} & 0.50 \\ \hhline{|=|=|=|=|=|}
+			p(\gls{LpMe})-m\gls{CTA} & \multicolumn{1}{c|}{1.0} & \multicolumn{1}{c|}{0.0954} & \multicolumn{1}{c|}{\num{5.6}} & - \\ \hline
+			\gls{DMAA} & \multicolumn{1}{c|}{363} & \multicolumn{1}{c|}{0.2024} & \multicolumn{1}{c|}{2.042} & 0.210 \\ \hline
+			\gls{V70} stock solution & \multicolumn{1}{c|}{0.4} & \multicolumn{1}{c|}{\num{0.6e-3}} & \multicolumn{1}{c|}{\num{2.0e-3}} & 0.123 \\ \hline
+			anisole & \multicolumn{1}{c|}{2452} & \multicolumn{1}{c|}{1.493} & \multicolumn{1}{c|}{13.80} & 1.50 \\ \hhline{|=|=|=|=|=|}
+			temperature [$^\circ\mathrm{C}$] & \multicolumn{4}{c|}{40} \\ \hline
+		\end{tabular}
+	\end{table}\noindent
+	The procedure was conducted analogue to the \gls{CE} experiments. As the \gls{SEC} for the p(\gls{LpMe}) was measured only after the r\gls{CE} experiment, the molar weight of the m\gls{CTA} was estimated which resulted in a higher amount of initiator than originally aimed for. The \gls{SEC} (\autoref{fig:SEC_rCE001}) shows no increase in the size distribution within the r\gls{CE} experiment compared to the first block. This is also visible in the results of the \gls{DOSY} analysis (\autoref{fig:DOSY_rCE001}). Further experiments could focus on a variation of conditions for the r\gls{CE}, as this a novel approach to creating p(\gls{LpMe}) nanoparticles eventually. Different concentrations of monomer, m\gls{CTA} and initiator should be tested.
 	\newpage
 	\printnoidxglossary[type=acronym]
 	\listoffigures
 	\addcontentsline{toc}{chapter}{List of Figures}
-	\listoftables
+	{\let\clearpage\relax\listoftables}
 	\addcontentsline{toc}{chapter}{List of Tables}
 		%\bibliographystyle{plain}
 	\printbibliography
@@ -568,7 +623,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/NMR/LpEt_08.06.2026.pdf}
-		\caption[\textsuperscript{1}\textit{H}-\gls{NMR} spectrum of \gls{LpEt}, synthesized via Fischer esterification.]{\centering\textsuperscript{1}\textit{H}-\gls{NMR} spectrum (600 MHz, \gls{CDCl3}) of \gls{LpEt}, synthesized via Fischer esterification.}
+		\caption[\textsuperscript{1}\textit{H}-\gls{NMR} spectrum of \gls{LpEt}, synthesized \textit{via} Fischer esterification.]{\centering\textsuperscript{1}\textit{H}-\gls{NMR} spectrum (600 MHz, \gls{CDCl3}) of \gls{LpEt}, synthesized \textit{via} Fischer esterification.}
 		\label{fig:NMR_LpEt}
 	\end{figure}\noindent
 	Peak list:\\
@@ -578,7 +633,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/NMR/LpMe_01.09.2026.pdf}
-		\caption[\textsuperscript{1}\textit{H}-\gls{NMR} spectrum of \gls{LpMe}, synthesized via Steglich esterification with \gls{EDC}.]{\centering\textsuperscript{1}\textit{H}-\gls{NMR} spectrum (600 MHz, \gls{CDCl3}) of \gls{LpEt}, synthesized via Steglich esterification with \gls{EDC}.}
+		\caption[\textsuperscript{1}\textit{H}-\gls{NMR} spectrum of \gls{LpMe}, synthesized \textit{via} Steglich esterification with \gls{EDC}.]{\centering\textsuperscript{1}\textit{H}-\gls{NMR} spectrum (600 MHz, \gls{CDCl3}) of \gls{LpEt}, synthesized \textit{via} Steglich esterification with \gls{EDC}.}
 		\label{fig:NMR_LpMe}
 	\end{figure}\noindent
 	Peak list:\\
@@ -614,7 +669,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/B_A_20_40_conversion.png}
-		\caption[Linearized conversions the polymerization of \glsentrytitlecase{LpMe}{short} with \glsentrytitlecase{MMPDT}{short}.]{\centering Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{long} polymerization of \glsentrytitlecase{LpMe}{long} with \glsentrytitlecase{MMPDT}{long}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\caption[Linearized conversions the polymerization of \glsentrytitlecase{LpMe}{short} with \glsentrytitlecase{MMPDT}{short}.]{\centering Linearized conversions of the different conditions for the \glsentrytitlecase{RAFT}{long} polymerization of \glsentrytitlecase{LpMe}{long} with \glsentrytitlecase{MMPDT}{long}, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
 		\label{fig:A_B_conversion}
 	\end{figure}\newpage
 	\subsection*{Variation of \glsentrytitlecase{RAFT}{long} agents for polymerization of \glsentrytitlecase{LpMe}{long}}
@@ -622,7 +677,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/RAFT_agents_conversion_180.png}
-		\caption[Linearized conversions for the different \glsentrytitlecase{RAFT}{short} agents for the polymerization of \glsentrytitlecase{LpMe}{short}.]{\centering Linearized conversions for the different \glsentrytitlecase{RAFT}{long} agents for the bulk polymerization of \glsentrytitlecase{LpMe}{long} at \SI{40}{\degreeCelsius}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\caption[Linearized conversions for the different \glsentrytitlecase{RAFT}{short} agents for the polymerization of \glsentrytitlecase{LpMe}{short}.]{\centering Linearized conversions for the different \glsentrytitlecase{RAFT}{long} agents for the bulk polymerization of \glsentrytitlecase{LpMe}{long} at \SI{40}{\degreeCelsius}, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
 		\label{fig:RAFT_var_conversion}
 	\end{figure}
 	\begin{table}[H]
@@ -644,7 +699,7 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/NMR/Kinetics_pDMAA.png}
-		\caption[Linearized conversions for the solution polymerization of \glsentrytitlecase{DMAA}{short}.]{\centering Linearized conversions for the solution polymerization of of \glsentrytitlecase{DMAA}{long} at \SI{70}{\degreeCelsius}, determined via \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
+		\caption[Linearized conversions for the solution polymerization of \glsentrytitlecase{DMAA}{short}.]{\centering Linearized conversions for the solution polymerization of of \glsentrytitlecase{DMAA}{long} at \SI{70}{\degreeCelsius}, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} (600 MHz, \gls{CDCl3}).}
 		\label{fig:pDMAA_kinetics}
 	\end{figure}
 	\newpage
@@ -653,14 +708,44 @@
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/NMR/PISA_stacked.pdf}
-		\caption[Stacked \glsentrytitlecase{NMR}{short} spectra of the substrates and the finished product from the \glsentrytitlecase{PISA}{short} experiment.]{\centering Stacked \glsentrytitlecase{NMR}{long} spectra of the substrates and the finished product from the \glsentrytitlecase{PISA}{long} experiment, determined via \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\caption[Stacked \glsentrytitlecase{NMR}{short} spectra of the substrates and the finished product from the \glsentrytitlecase{PISA}{short} experiment.]{\centering Stacked \glsentrytitlecase{NMR}{long} spectra of the substrates and the finished product from the \glsentrytitlecase{PISA}{long} experiment, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
 		\label{fig:NMR_PISA_stacked}
 	\end{figure}
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=\textwidth]{Graphs/NMR/PISA_DOSY.pdf}
-		\caption[\glsentrytitlecase{DOSY}{short} spectra of the purified product from the \glsentrytitlecase{PISA}{short} experiment.]{\centering \glsentrytitlecase{DOSY}{long} spectra of the purified product from the \glsentrytitlecase{PISA}{long} experiment, determined via \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\caption[\glsentrytitlecase{DOSY}{short} spectra of the purified product from the \glsentrytitlecase{PISA}{short} experiment.]{\centering \glsentrytitlecase{DOSY}{long} spectra of the purified product from the \glsentrytitlecase{PISA}{long} experiment, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
 		\label{fig:DOSY_PISA}
+	\end{figure}
+	\newpage
+	\subsection*{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+	\addcontentsline{toc}{subsection}{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=\textwidth]{Graphs/NMR/CE001_DOSY.pdf}
+		\caption[\glsentrytitlecase{DOSY}{short} spectra of the purified product from the \glsentrytitlecase{CE}{short} experiment CE001.]{\centering \glsentrytitlecase{DOSY}{long} spectra of the purified product from the \glsentrytitlecase{CE}{long} experiment CE001, synthesized with smaller concentrations of \gls{V70}, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\label{fig:DOSY_CE001}
+	\end{figure}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=\textwidth]{Graphs/NMR/CE003_DOSY.pdf}
+		\caption[\glsentrytitlecase{DOSY}{short} spectra of the purified product from the \glsentrytitlecase{CE}{short} experiment CE003.]{\centering \glsentrytitlecase{DOSY}{long} spectra of the purified product from the \glsentrytitlecase{CE}{long} experiment CE003, synthesized with higher concentrations of \gls{LpMe}, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\label{fig:DOSY_CE003}
+	\end{figure}
+	\newpage
+	\subsection*{Reverse \glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	\addcontentsline{toc}{subsection}{Reverse \glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=\textwidth]{Graphs/NMR/rCE001_Stacked.pdf}
+		\caption[Stacked \glsentrytitlecase{NMR}{short} spectra of the purified product from the Reverse \glsentrytitlecase{CE}{short} experiment rCE001.]{\centering Stacked \glsentrytitlecase{NMR}{long} spectra of the purified product from the Reverse \glsentrytitlecase{CE}{long} experiment rCE001, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\label{fig:NMR_rCE001_stacked}
+	\end{figure}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=\textwidth]{Graphs/NMR/rCE001_DOSY}
+		\caption[\glsentrytitlecase{DOSY}{short} spectra of the purified product from the Reverse \glsentrytitlecase{CE}{short} experiment rCE001.]{\centering \glsentrytitlecase{DOSY}{long} spectra of the purified product from the Reverse \glsentrytitlecase{CE}{long} experiment rCE001, determined \textit{via} \textsuperscript{1}\textit{H}-\gls{NMR} \newline(600 MHz, \gls{CDCl3}).}
+		\label{fig:DOSY_rCE001}
 	\end{figure}
 	\newpage
 	\section*{\glsentrytitlecase{SEC}{long}}
@@ -737,6 +822,61 @@
 	\end{tabular}
 \end{table}
 \newpage
+\subsection*{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+\addcontentsline{toc}{subsection}{\glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{DMAA}{long}) with \glsentrytitlecase{LpMe}{long}}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/CE002_pDMAA.png}
+	\caption[\glsentrytitlecase{SEC}{short} of the \glsentrytitlecase{CE}{short} experiment with p(\glsentrytitlecase{DMAA}{short}) and \glsentrytitlecase{LpMe}{short} (CE002).]{\centering\glsentrytitlecase{SEC}{long} of the \glsentrytitlecase{CE}{long} experiment with Poly(\glsentrytitlecase{DMAA}{long}) (18.08.2026) and \glsentrytitlecase{LpMe}{long} (CE002).}
+	\label{fig:SEC_CE002}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/CE001_pDMAA.png}
+	\caption[\glsentrytitlecase{SEC}{short} of the \glsentrytitlecase{CE}{short} experiment with p(\glsentrytitlecase{DMAA}{short}) and \glsentrytitlecase{LpMe}{short} (CE001).]{\centering\glsentrytitlecase{SEC}{long} of the \glsentrytitlecase{CE}{long} experiment with Poly(\glsentrytitlecase{DMAA}{long}) (03.09.2026) and \glsentrytitlecase{LpMe}{long}, synthesized with a lower \gls{V70} concentration (CE001).}
+	\label{fig:SEC_CE001}
+\end{figure}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/CE003_pDMAA_all.png}
+	\caption[\glsentrytitlecase{SEC}{short} of the \glsentrytitlecase{CE}{short} experiment with p(\glsentrytitlecase{DMAA}{short}) and \glsentrytitlecase{LpMe}{short} (CE003).]{\centering\glsentrytitlecase{SEC}{long} of the \glsentrytitlecase{CE}{long} experiment with Poly(\glsentrytitlecase{DMAA}{long}) (03.09.2026) and \glsentrytitlecase{LpMe}{long}, synthesized with a higher \gls{LpMe} concentration (CE003).}
+	\label{fig:SEC_CE003}
+\end{figure}
+\begin{table}[H]
+	\centering
+	\caption{\gls{Mw}, \gls{Mn} and \gls{dispersity} of the corresponding chromatograms from \autoref{fig:SEC_CE002}, \ref{fig:SEC_CE001} and \ref{fig:SEC_CE003}.}
+	\label{tab:SEC_CE001-3}
+	\begin{tabular}{|c|c|c|cc|}
+		\hline
+		\multirow{2}{*}{} & \multirow{2}{*}{\textbf{CE001}} & \multirow{2}{*}{\textbf{CE002}} & \multicolumn{2}{c|}{\textbf{CE003}} \\ \cline{4-5} 
+		&  &  & \multicolumn{1}{c|}{low molecular weight} & high molecular weight \\ \hline
+		\gls{Mn} [g/mol] & 3323 & 5385 & \multicolumn{1}{c|}{3052} & 142600 \\ \hline
+			\gls{Mw} [g/mol] & 4202 & 6604 & \multicolumn{1}{c|}{4096} & 254200 \\ \hline
+				\gls{dispersity} & 1.264 & 1.226 & \multicolumn{1}{c|}{1.342} & 1.782 \\ \hline
+			\end{tabular}
+		\end{table}
+\newpage
+\subsection*{Reverse \glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+\addcontentsline{toc}{subsection}{Reverse \glsentrytitlecase{CE}{long} in solution of Poly(\glsentrytitlecase{LpMe}{long}) with \glsentrytitlecase{DMAA}{long}}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=\textwidth]{Graphs/SEC/rCE001_pLpMe.png}
+	\caption[\glsentrytitlecase{SEC}{short} of p(\glsentrytitlecase{LpMe}{short}) and the Reverse \glsentrytitlecase{CE}{short} experiment with p(\glsentrytitlecase{LpMe}{short}) and \glsentrytitlecase{DMAA}{short} (rCE001).]{\centering\glsentrytitlecase{SEC}{long} of Poly(\glsentrytitlecase{LpMe}{long}) and the Reverse\glsentrytitlecase{CE}{long} experiment with Poly(\glsentrytitlecase{LpMe}{long}) and \glsentrytitlecase{DMAA}{long} (rCE001).}
+	\label{fig:SEC_rCE001}
+\end{figure}
+\begin{table}[H]
+	\centering
+	\caption{\gls{Mw}, \gls{Mn} and \gls{dispersity} of the corresponding chromatogram from \autoref{fig:SEC_rCE001}.}
+	\begin{tabular}{|c|c|c|}
+		\hline
+		\multirow{2}{*}{} & \multirow{2}{*}{\textbf{pLpMe}} & \multirow{2}{*}{\textbf{rCE001}} \\
+		&  &  \\ \hline
+		\gls{Mn} [g/mol] & 16950 & 15700 \\ \hline
+			\gls{Mw} [g/mol] & 11340 & 11330 \\ \hline
+				\gls{dispersity} & 1.495 & 1.386 \\ \hline
+			\end{tabular}
+		\end{table}
+\newpage
 \section*{\glsentrytitlecase{MALDI}{long} Measurements}
 \addcontentsline{toc}{section}{\glsentrytitlecase{MALDI}{long} Measurements}
 \subsection*{Variation of Conditions for \glsentrytitlecase{MMPDT}{short}}
@@ -744,25 +884,25 @@
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_A20.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at room temperature.]{\centering Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at room temperature, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at room temperature.]{\centering Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at room temperature, including identified end groups.}
 	\label{fig:MALDI_A20}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_A40.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the solution polymerization at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_A40}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_B20.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at room temperature.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at room temperature, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at room temperature.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at room temperature, including identified end groups.}
 	\label{fig:MALDI_B20}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_B40.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_B40}
 \end{figure}\noindent
 \subsection*{Variation of \glsentrytitlecase{RAFT}{long} agents for polymerization of \glsentrytitlecase{LpMe}{long}}
@@ -770,31 +910,31 @@
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_MMPDT1.PNG}
-	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_MMPDT1}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_MMPDT2.PNG}
-	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{MMPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{MMPDT} at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_MMPDT2}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPDT1.PNG}
-	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[First results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering First results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_CPDT1}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPDT2.PNG}
-	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Second results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPDT}.]{\centering Second results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPDT} at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_CPDT2}
 \end{figure}\noindent
 \begin{figure}[H]
 	\centering
 	\includegraphics[width=\textwidth]{Graphs/MALDI/MALDI_CPBT.PNG}
-	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPBT}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPBT} at \SI{40}{\degreeCelsius}, including identified endgroups.}
+	\caption[Results of the \glsxtrshort{MALDI} analysis of the bulk polymerization with \gls{CPBT}.]{\centering Results of the \glsxtrfull{MALDI} analysis of the bulk polymerization with \gls{CPBT} at \SI{40}{\degreeCelsius}, including identified end groups.}
 	\label{fig:MALDI_CPBT}
 \end{figure}\newpage
 \section*{\glsentrytitlecase{DLS}{long} Measurements}

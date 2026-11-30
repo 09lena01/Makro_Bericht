@@ -11,12 +11,17 @@
 \contentsline {table}{\numberline {3.7}{\ignorespaces Used chemicals for solution polymerization at \SI {70}{\degreeCelsius } of \@glsentrytitlecase {DMAA}{short}.}}{16}{table.3.7}%
 \contentsline {table}{\numberline {3.8}{\ignorespaces Used chemicals for \@glsentrytitlecase {PISA}{short} of p(\@glsentrytitlecase {DMAA}{short}) and \@glsentrytitlecase {LpMe}{short}.}}{17}{table.3.8}%
 \contentsline {table}{\numberline {3.9}{\ignorespaces Used chemical for the degradation of the nanoparticles the \@glsentrytitlecase {PISA}{short} with \@glsentrytitlecase {TCEP}{short}.}}{18}{table.3.9}%
-\contentsline {table}{\numberline {3.10}{\ignorespaces Used chemicals for \@glsentrytitlecase {CE}{short} of p(\@glsentrytitlecase {DMAA}{short}) with \@glsentrytitlecase {LpMe}{short}.}}{18}{table.3.10}%
+\contentsline {table}{\numberline {3.10}{\ignorespaces Used chemicals for \@glsentrytitlecase {CE}{short} of p(\@glsentrytitlecase {DMAA}{short}) (18.08.2026) with \@glsentrytitlecase {LpMe}{short}.}}{18}{table.3.10}%
+\contentsline {table}{\numberline {3.11}{\ignorespaces Used chemicals for \@glsentrytitlecase {CE}{short} of p(\@glsentrytitlecase {DMAA}{short}) (09.03.2026) with \@glsentrytitlecase {LpMe}{short} (CE001 \& CE003).}}{19}{table.3.11}%
+\contentsline {table}{\numberline {3.12}{\ignorespaces Used chemicals for solution polymerization at \SI {40}{\degreeCelsius } of \@glsentrytitlecase {LpMe}{short}.}}{19}{table.3.12}%
+\contentsline {table}{\numberline {3.13}{\ignorespaces Used chemicals for r\@glsentrytitlecase {CE}{short} of p(\@glsentrytitlecase {LpMe}{short}) with \@glsentrytitlecase {DMAA}{short}.}}{20}{table.3.13}%
 \contentsline {table}{\numberline {A1}{\ignorespaces Conversions of the different \@glsentrytitlecase {RAFT}{short} agents.}}{A7}{table.3.1}%
-\contentsline {table}{\numberline {A2}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_A_B_total}.}}{A11}{table.3.2}%
-\contentsline {table}{\numberline {A3}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_pDMAA1808} and \ref {fig:SEC_pDMAA0309}.}}{A13}{table.3.3}%
-\contentsline {table}{\numberline {A4}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_PISA}.}}{A14}{table.3.4}%
-\contentsline {table}{\numberline {A5}{\ignorespaces Results on the \@glsentrytitlecase {DLS}{short} analysis of p(\@glsentrytitlecase {DMAA}{short}) from \autoref {fig:DLS_pDMAA}.}}{A20}{table.3.5}%
-\contentsline {table}{\numberline {A6}{\ignorespaces R\textsubscript {z} and \@glsentrytitlecase {PDI}{short} of the \@glsentrytitlecase {DLS}{short} measurements for the \@glsentrytitlecase {PISA}{short} experiment from \autoref {fig:DLS_PISA}.}}{A21}{table.3.6}%
-\contentsline {table}{\numberline {A7}{\ignorespaces R\textsubscript {z} of the \@glsentrytitlecase {DLS}{short} measurements for the degradation experiment from \autoref {fig:DLS_PISA_deg1} and \ref {fig:DLS_PISA_deg20}.}}{A23}{table.3.7}%
+\contentsline {table}{\numberline {A2}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_A_B_total}.}}{A15}{table.3.2}%
+\contentsline {table}{\numberline {A3}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_pDMAA1808} and \ref {fig:SEC_pDMAA0309}.}}{A17}{table.3.3}%
+\contentsline {table}{\numberline {A4}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_PISA}.}}{A18}{table.3.4}%
+\contentsline {table}{\numberline {A5}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatograms from \autoref {fig:SEC_CE002}, \ref {fig:SEC_CE001} and \ref {fig:SEC_CE003}.}}{A21}{table.3.5}%
+\contentsline {table}{\numberline {A6}{\ignorespaces \gls {Mw}, \gls {Mn} and \gls {dispersity} of the corresponding chromatogram from \autoref {fig:SEC_rCE001}.}}{A22}{table.3.6}%
+\contentsline {table}{\numberline {A7}{\ignorespaces Results on the \@glsentrytitlecase {DLS}{short} analysis of p(\@glsentrytitlecase {DMAA}{short}) from \autoref {fig:DLS_pDMAA}.}}{A28}{table.3.7}%
+\contentsline {table}{\numberline {A8}{\ignorespaces R\textsubscript {z} and \@glsentrytitlecase {PDI}{short} of the \@glsentrytitlecase {DLS}{short} measurements for the \@glsentrytitlecase {PISA}{short} experiment from \autoref {fig:DLS_PISA}.}}{A29}{table.3.8}%
+\contentsline {table}{\numberline {A9}{\ignorespaces R\textsubscript {z} of the \@glsentrytitlecase {DLS}{short} measurements for the degradation experiment from \autoref {fig:DLS_PISA_deg1} and \ref {fig:DLS_PISA_deg20}.}}{A31}{table.3.9}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
